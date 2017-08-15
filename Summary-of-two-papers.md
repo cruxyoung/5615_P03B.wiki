@@ -1,4 +1,4 @@
-##UNDERSTANDING BLACK-BOX PREDICTIONS VIA INFLUENCE FUNCTION##
+## UNDERSTANDING BLACK-BOX PREDICTIONS VIA INFLUENCE FUNCTION ##
 
 All the information and thinking of the model learning are generated through continuous training, so you can query the extent to which a particular forecast is affected by a different data point.
 
@@ -6,7 +6,7 @@ If a particular training point does not exist or is weakly disturbed, such as fi
  We know that the model is obtained through training data, and we write it into a formula and then know how the model will change after changing the training data, and we can better understand the predictions of the model by deviating from the training data. The influence function provides an efficient means for these things. 
 
 
-##DISTILL THE KNOWLEDGE IN A NEURAL NETWORK##
+## DISTILL THE KNOWLEDGE IN A NEURAL NETWORK ##
 
 The distillation method can be used to migrate to small-scale models with fine-grained knowledge of large-scale training models to improve learning efficiency and to enhance the classification effect of instances that are prone to confusion in small-granularity tasks.
 
