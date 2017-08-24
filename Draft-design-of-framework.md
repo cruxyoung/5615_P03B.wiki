@@ -3,10 +3,10 @@ The framework consists of several parts including data set, models, influence fu
 MODELS AND DATA SETS<br/>
 According to the paper, the type of training model does not really matter in this case because all the training models will be treated as a black box. As a user we do not care what happened inside, so we decide to prepare a variety of models for user to choose. And the data sets are separately stored for reducing the size of the code
 
-INFLUENCE FUCNTION
+INFLUENCE FUCNTION<br/>
 The implementation of influence function including computation and visualization are mostly realized so we can adapt from the source code of the paper. All these implementations will be stored in influence function. 
 
-COMMAND LINE INTERFACE
+COMMAND LINE INTERFACE<br/>
 For the command line interface, currently we separate the whole process of machine learning into many steps for the sake of flexibility. So we design this interface for to interact with the framework. 
 The basic operation will be(could change later):
 list
