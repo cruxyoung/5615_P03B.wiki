@@ -1,6 +1,6 @@
 The framework consists of several parts including data set, models, influence function implementation and a command line interface which provides the user with a flexible way of doing machine learning and combining the influence function into it.
 
-MODELS AND DATA SETS
+MODELS AND DATA SETS<br/>
 According to the paper, the type of training model does not really matter in this case because all the training models will be treated as a black box. As a user we do not care what happened inside, so we decide to prepare a variety of models for user to choose. And the data sets are separately stored for reducing the size of the code
 
 INFLUENCE FUCNTION
