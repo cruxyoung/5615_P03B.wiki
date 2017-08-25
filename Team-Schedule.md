@@ -27,11 +27,11 @@ W11-12: <br/>
 Wrap up: reports, develop interface/documentations
 
 ## Team Track Record
-**10 Aug - 17 Aug**, every member reads essential papers giving by client, and communicates with problems.
+**10 Aug - 17 Aug (week2 1st meeting with client)**, every member reads essential papers giving by client, and communicates with problems.
 
-**18 Aug - 18 Aug**, mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
+**18 Aug - 24 Aug (week3)**, mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
 
-**21 Aug - 28 Aug**, get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
+**24 Aug (week4 2nd meeting with client)**, get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
 
 **28 Aug - 31 Aug**, team check the first report content, and finish the individual and group report.
 
