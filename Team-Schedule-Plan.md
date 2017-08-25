@@ -25,5 +25,11 @@ The schedule is flexible, e.g. you can get data before you implement the code.
 
 21 Aug - 28 Aug, each team member writes draft for report 1
 
----|---|---
-aaa|aaa|aaa
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       |        This |     This     
+| column     |      column |    column    
+| will       |        will |     will     
+| be         |          be |      be      
+| left       |       right |    center    
+| aligned    |     aligned |   aligned
