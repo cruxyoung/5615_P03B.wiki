@@ -1,5 +1,6 @@
 ## **MEETING TIME**
 **Team Meeting** in Thursday morning every week (3 times already)
+
 **Client Meeting** in Wednesday every two weeks (2 times already, changed from Thursday to Wednesday)
 
 # Project Plan
@@ -27,9 +28,12 @@ Wrap up: reports, develop interface/documentations
 
 ## Team Track Record
 **10 Aug - 17 Aug**, every member reads essential papers giving by client, and communicates with problems.
+
 **18 Aug - 18 Aug**, mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
+
 **21 Aug - 28 Aug**, get familiar with the paper, _<Understanding Black-box Predictions via Influence Functions>_ each team member writes draft for report 1, Jie is charge of the demostration in week5.
-**28 Aug**, 
+
+**28 Aug - 31 Aug**, team check the first report content, and finish the individual and group report.
 
 
 ### Team Role Plan
