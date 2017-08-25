@@ -24,5 +24,6 @@ Wrap up: reports, develop interface/documentations
 The schedule is flexible, e.g. you can get data before you implement the code.
 
 21 Aug - 28 Aug, each team member writes draft for report 1
+
 ---|---|---
 aaa|aaa|aaa
