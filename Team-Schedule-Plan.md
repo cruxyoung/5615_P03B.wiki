@@ -31,7 +31,7 @@ Wrap up: reports, develop interface/documentations
 
 **18 Aug - 18 Aug**, mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
 
-**21 Aug - 28 Aug**, get familiar with the paper, `_Understanding Black-box Predictions via Influence Functions_` each team member writes draft for report 1, Jie is charge of the demostration in week5.
+**21 Aug - 28 Aug**, get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
 
 **28 Aug - 31 Aug**, team check the first report content, and finish the individual and group report.
 
