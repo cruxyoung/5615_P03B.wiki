@@ -9,3 +9,7 @@ As an organization, we want to differentiate the value of the data which are inp
 As an organization, we want to improve the accuracy of product recommendations, so that we can attractive more consumers and provide the most related products.
 
 As a system user, I want to view all the data-set which I can use in the shell so that I can choose a data-set as input data.
+
+As a system user, I want to fetch the data-set in the shell so that I can see the detailed information of this data-set.
+
+As a system user, I want to choose the feathers and labels of the data-set I fetched before so that I can do the machine learning for this data.
