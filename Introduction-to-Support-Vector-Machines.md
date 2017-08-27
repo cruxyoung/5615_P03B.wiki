@@ -1,0 +1,1 @@
+[Introduction to Support Vector Machines（SVM）](http://docs.opencv.org/2.4/doc/tutorials/ml/introduction_to_svm/introduction_to_svm.html#goal)
