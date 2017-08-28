@@ -9,6 +9,7 @@ In order to improve the accuracy of the output from the machine learning model, 
 Project Tasks:
 
 The main objective for us is to develop a system with:
+
 1)Data input; (we can use some online data online as examples at first to testify system implementation);
 
 2)Do research and understand machine learning models and their selection (the models could be Random Forest, SVM, Naïve Bayes); 
