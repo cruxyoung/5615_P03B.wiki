@@ -46,5 +46,5 @@ all members participate in _programming_ and document _writing_.
 | JIE YANG       |        Coach |    Demo and Poster, Tester     
 | ZIXIN CHENG    |   Researcher |    Structure Designer      
 | TIANYU MA      |    Doomsayer |    Github Experts    
-| NELSON         |  EX Expoerts |    Tracker, Researcher
+| NELSON         |   EX Experts |    Tracker, Researcher
 | TONG LI        |      Tracker |    Researcher
