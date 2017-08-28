@@ -1,6 +1,6 @@
 Draft of Project Background:
 
-Nowadays, understanding customers’ decision behavior is significant in different applications. In many cases, customers might not even be aware of their motivations or their behaviors. Understanding consumer behavior is essential for the success of any organization. Organizations want to analyze and understand consumers’ behavior in order to generate products that will be embraced and purchased, so they can sell more products and earn more profits.
+Nowadays, It is important to understand customers’ decision behavior in different applications. In many cases, customers might not even be aware of their motivations or their behaviors. Understanding consumer behavior is essential for the success of any organization. Organizations want to analyze and understand consumers’ behavior in order to generate products that will be embraced and purchased, so they can sell more products and earn more profits.
 
 Thus, we aim to collect customers’ data, then analyze and interpret them by using the machine learning models and generate some recommendations for customers’ optimal decision making, finally we need to visualize the output and interpretation to help people understand it. 
 
@@ -12,7 +12,7 @@ The main objective for us is to develop a system with:
 
 1)Data input; (we can use some online data online as examples at first to testify system implementation);
 
-2)Do research and understand machine learning models and their selection (the models could be Random Forest, SVM, Naïve Bayes); 
+2)Do research and understand machine learning models and their selection (the models could be Random Forest, SVMs, Naïve Bayes); 
 
 3)Get the output from machine learning model, and the influence based model interpretation; 
 
