@@ -13,3 +13,5 @@ As a system user, I want to view all the data-set which I can use in the shell s
 As a system user, I want to fetch the data-set in the shell so that I can see the detailed information of this data-set.
 
 As a system user, I want to choose the feathers and labels of the data-set I fetched before so that I can do the machine learning for this data.
+
+As a system user, I want to train the data so that I can see the difference between train score and test score.
