@@ -44,7 +44,7 @@ all members participate in _programming_ and document _writing_.
 | ZHILINWEI CHEN |      Manager |    Tracker, Researcher     
 | XIN LI         |     Customer |    Researcher, Tester    
 | JIE YANG       |        Coach |    Demo and Poster, Tester     
-| ZHIXIN CHENG   |   Researcher |    Structure Designer      
+| ZIXIN CHENG    |   Researcher |    Structure Designer      
 | TIANYU MA      |    Doomsayer |    Github Experts    
 | NELSON         |  EX Expoerts |    Tracker, Researcher
 | TONG LI        |      Tracker |    Researcher
