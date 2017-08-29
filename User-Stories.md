@@ -23,6 +23,7 @@
 12.As a system user, I want filter all the valid data， so that we can improve the accuracy of the prediction.
 
 -Lee
+
 1.As a normal customer, I want to know what the products recommendations generated from the model, so that I can view the related product information to help me make right decisions.
 
 2.As an organization, we want to analyze consumers’ behaviors so that we can provide the products that are more likely to be purchased by corresponding customers.
