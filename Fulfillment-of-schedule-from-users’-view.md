@@ -1,6 +1,6 @@
 1.Normal customers' view:
 
-    Users can see the simple pattern of the customer analysis diagram, and learn about the concepts and meanings of the goods recommendation which generated from the machine learning model. Normal customers begin to know why their behavior and motivation can be classified and regressed and realise how important about the data from their daily life.
+   Users can see the simple pattern of the customer analysis diagram, and learn about the concepts and meanings of the goods recommendation which generated from the machine learning model. Normal customers begin to know why their behavior and motivation can be classified and regressed and realise how important about the data from their daily life.
 
 2.Organizations' view: 
 
