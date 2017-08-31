@@ -6,7 +6,7 @@ Group: P03B
 | XIN LI         |     Customer |    Researcher, Tester     | <a href='#'>xili9459</a> |
 | JIE YANG       |        Coach |    Demo and Poster, Tester| <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-reprot:-Jie-Yang'>jyan3010</a> |
 | ZIXIN CHENG    |   Researcher |    Structure Designer     | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Zixin-Cheng'>zche6686</a> |
-| TIANCHEN MA    |    Doomsayer |    Github Experts         | <a href='#'>...</a> |
+| TIANCHEN MA    |    Doomsayer |    Github Experts         | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Tianchen-Ma'>...</a> |
 | NELSON         |   EX Experts |    Tracker, Researcher    | <a href='#'>...</a> |
 | TONG LI        |      Tracker |    Researcher             | <a href='#'>toli8451</a> |
 
