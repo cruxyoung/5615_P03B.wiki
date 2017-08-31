@@ -5,5 +5,5 @@ In our project, we need to learn and implement various models of machine learnin
 # Individual work  
 | Description | Evidence|  
 | --- | --- |  
-|Do research online and read relevant articles to study Machine Learning|[Machine Learning 1](http://ml.memect.com/article/machine-learning-guide.html) <br /> [Machine Learning 2] (http://open.163.com/special/opencourse/machinelearning.html)<br /> [Machine Learning 3](http://blog.csdn.net/ritterliu/article/details/54821300) <br />
+|Do research online and read relevant articles to study Machine Learning|[Machine Learning 1](http://ml.memect.com/article/machine-learning-guide.html) <br /> [Machine Learning 2] (http://open.163.com/special/opencourse/machinelearning.html) <br /> [Machine Learning 3](http://blog.csdn.net/ritterliu/article/details/54821300) <br />
 
