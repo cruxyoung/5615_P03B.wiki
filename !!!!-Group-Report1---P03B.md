@@ -2,13 +2,13 @@ Group: P03B
 
 | Name | Main Roles | Other Roles | Individual Report Link |
 |:-----------|------------:|:------------:|:------------:|
-| ZHILINWEI CHEN |      Manager |    Tracker, Researcher    | ... |
-| XIN LI         |     Customer |    Researcher, Tester     | ... |
-| JIE YANG       |        Coach |    Demo and Poster, Tester| ... |
-| ZIXIN CHENG    |   Researcher |    Structure Designer     | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Zixin-Cheng'>CZX</a> |
-| TIANCHEN MA    |    Doomsayer |    Github Experts         | ... |
-| NELSON         |   EX Experts |    Tracker, Researcher    | ... |
-| TONG LI        |      Tracker |    Researcher             | ... |
+| ZHILINWEI CHEN |      Manager |    Tracker, Researcher    | <a href='#'>zche4910</a> |
+| XIN LI         |     Customer |    Researcher, Tester     | <a href='#'>xili9459</a> |
+| JIE YANG       |        Coach |    Demo and Poster, Tester| <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-reprot:-Jie-Yang'>jyan3010</a> |
+| ZIXIN CHENG    |   Researcher |    Structure Designer     | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Zixin-Cheng'>zche6686</a> |
+| TIANCHEN MA    |    Doomsayer |    Github Experts         | <a href='#'>...</a> |
+| NELSON         |   EX Experts |    Tracker, Researcher    | <a href='#'>...</a> |
+| TONG LI        |      Tracker |    Researcher             | <a href='#'>...</a> |
 
 # Introduction
 
