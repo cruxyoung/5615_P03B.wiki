@@ -75,26 +75,33 @@ The current acceptance test can make sure that the data input has met the requir
 
 # System Structure
 
+![structure](/Max_demos/5615_P03B/Img/structure.jpeg)
+
 The diagram above illustrated the overall system structure of our machine learning model. To establish a thorough machine learning model, we have two types of datasets. One is training data, contains question (called ‘feature’) and answer (called ‘label’). We use training dataset to train the machine learning model. The another one is predicting data, contains only question (called ‘label’), the machine learning model need to predict the label based on what it learnt from training data. Then, we treat the predicting result as training dataset to train the machine learning model again. We also use matplotlib to visualize the predicting result to make sure end users are able to understand the predicting result.
 
 # Development Tools
 
 **Tools**:
+
 PyCharm (Mac version and Microsoft version)
 PyCharm is a very powerful IDE build for Python project. In our project, it will be used as the main IDE to build the project.
 
-**Sublime Text (Mac version and Microsoft version)**
+**Sublime Text (Mac version and Microsoft version)**:
+
 Sublime Text is a lightweight source code editor with lots of powerful plug-ins, it will be used when minor modifications needed in the project code or when there is needs to check source codes from other relevant projects 
 
 **Language**:
+
 Python
 Python is one of the most popular programming languages used in machine learning and data analysis area. It will also be used as the main language used in our project.
 
 **Source code management**:
+
 Git, Github
 Git is the one of the most popular version control system. It is very powerful and convenient to use. Github is a website built based on Git and is used for distributed version control when a project is built by multiple developer, which is suitable for our project.
 
 **Packages (Python)**:
+
 Data analysis
 Pandas, numpy, seaborn;
 Graphical data
