@@ -1,3 +1,5 @@
+### NAME：Zhe Liu
+### SID：450182813
 # 1.project introduction
 Our project is mainly focus on analyzing the product data and customer data for customer’s optimal decision making,and extreme programming(XP) is our working pattern.Machine learning models and influence function are two key approaches to build this system.In this system,machine learning models such as support vector models and random forest help us get a rough prediction.Influence function is used to analyse the influence of the training data which was inputted in machine learning models.We need to figure out these two parts to finish our project.
 # 2.XP roles
