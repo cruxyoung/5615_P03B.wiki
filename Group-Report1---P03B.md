@@ -149,4 +149,5 @@ Random forests have been proved that had overfitting problem dealing with classi
 **References**
 
 `[1] Koh, P. and Liang, P. (2017). Understanding Black-box Predictions via Influence Functions. [online] PMLR. Available at: http://proceedings.mlr.press/v70/koh17a.html.`
+
 `[2] OpenAI Blog. (2017). Attacking Machine Learning with Adversarial Examples. [online] Available at: https://blog.openai.com/adversarial-example-research`
