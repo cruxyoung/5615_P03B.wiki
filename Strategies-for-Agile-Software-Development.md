@@ -1,1 +1,1 @@
-[http://www.agilemodeling.com/essays/agileDocumentation.htm](http://www.agilemodeling.com/essays/agileDocumentation.htm)
+[Strategies for Agile Software Development](http://www.agilemodeling.com/essays/agileDocumentation.htm)
