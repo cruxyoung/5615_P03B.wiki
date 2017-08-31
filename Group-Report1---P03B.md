@@ -143,6 +143,9 @@ Random forests have been proved that had overfitting problem dealing with classi
 
 **Gantt chart**
 
+![plan_gantt1](https://github.com/cruxyoung/5615_P03B/blob/Max_demos/Img/gantt1.jpeg)
+![plan_gantt1](https://github.com/cruxyoung/5615_P03B/blob/Max_demos/Img/gant2.jpeg)
+
 **References**
 
 `[1] Koh, P. and Liang, P. (2017). Understanding Black-box Predictions via Influence Functions. [online] PMLR. Available at: http://proceedings.mlr.press/v70/koh17a.html.`
