@@ -8,6 +8,6 @@ I studied the [machine learning online course](https://www.coursera.org/learn/ma
 ## 3.2 Influence function research
 The most important Learning materials for this project is the paper "Understanding Black-box Prediction via Influence Functions". we discussed how to run the [code](https://github.com/kohpangwei/influence-release/) and use it in our system.
 # 4.Individual Contribution
-4.1 Write part of [user stories](https://github.com/cruxyoung/5615_P03B/wiki/User-Stories) for this application.
-4.2 summarize the [Fulfillment of schedule from users’ view](https://github.com/cruxyoung/5615_P03B/blob/Nelson_demo/README.md) to week5.
-4.3 Technical Contribution:I run one example of [SVM-Classifier code](https://github.com/cruxyoung/5615_P03B/tree/Nelson_demo) in my github branch and try to understand the structure of SVMs to prepare to make use of the model in the future.
+### 4.1 Write part of [user stories](https://github.com/cruxyoung/5615_P03B/wiki/User-Stories) for this application.
+### 4.2 summarize the [Fulfillment of schedule from users’ view](https://github.com/cruxyoung/5615_P03B/blob/Nelson_demo/README.md) to week5.
+### 4.3 Technical Contribution:I run one example of [SVM-Classifier code](https://github.com/cruxyoung/5615_P03B/tree/Nelson_demo) in my github branch and try to understand the structure of SVMs to prepare to make use of the model in the future.
