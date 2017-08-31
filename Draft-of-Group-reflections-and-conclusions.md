@@ -16,5 +16,5 @@ Naïve Bayes
 3. Naïve Bayes set up based on conditional independence hypothesis, but in real situation, it is very difficult to be completely independent.
 
 ## Gantt Chart
-![](5615_P03B/Img/Gantt Chart 1.png)
+![](5615_P03B/Img/Gantt Chart 1.png)  
 ![](5615_P03B/Img/Gantt Chart 2.png)
