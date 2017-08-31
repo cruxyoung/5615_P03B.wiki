@@ -5,7 +5,10 @@ The table below illustrates the personal weekly schedule with relevant evidence.
 ## Weekly schedule with evidence
 | Week | Description | Evidence|
 | --- | --- | --- |
-| 1-2 | * Get in touch with our client.* Learn basic knowledges of machine learning. * Project kick-off meeting| |
+| 1-2 | 
+* Get in touch with our client. 
+* Learn basic knowledges of machine learning. 
+* Project kick-off meeting| |
 
 
 ## List of contributions to the project
