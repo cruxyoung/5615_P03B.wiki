@@ -17,3 +17,4 @@ Naïve Bayes
 
 ## Gantt Chart
 ![](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%201.png)
+![](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%202.png)
