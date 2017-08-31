@@ -1,0 +1,1 @@
+[http://www.agilemodeling.com/essays/agileDocumentation.htm](http://www.agilemodeling.com/essays/agileDocumentation.htm)
