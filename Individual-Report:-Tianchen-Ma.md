@@ -24,12 +24,12 @@ Get code and understand them
 
 # 3. Individual Contribution
 ## * Technical [Github Branch](https://github.com/cruxyoung/5615_P03B/tree/Ma_demo)
-        a. Get scikit-learn packages and learn to use Naive Bayes part. Handle .csv type data input.
-        b. Get Influence Function code and run them. I'm still trying to understand the code structure. After that,  my next target is to implement it into machine learning code and use it to calculate influence of figures used to train the model.
+a. Get scikit-learn packages and learn to use Naive Bayes part. Handle .csv type data input.
+b. Get Influence Function code and run them. I'm still trying to understand the code structure. After that,  my next target is to implement it into machine learning code and use it to calculate influence of figures used to train the model.
 ## * Others
-        a. Built Github repository;
-        b. Write Naive Bayes part wiki page, manage wiki pages;
-        c. Write Tools part in documentation, document normalisation; 
+a. Built Github repository;
+b. Write Naive Bayes part wiki page, manage wiki pages;
+c. Write Tools part in documentation, document normalisation; 
 
 # 4. Individual Reflections
 ## a. Version Control
