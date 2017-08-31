@@ -104,10 +104,10 @@ Sklearn, tenserflow;
 
 # Information Research
 
-Initially, to understand several important machine learning models, before any real actions taken. Based on the purpose of this project, we have researched for several machine learning models, including SVM (Support Vector Machine), Naïve Bayes and Random Forest. Due to the difference of these models, the main reason to decide the chosen model depends on the specific data entered. First of all, SVM (Support Vector Machine), is a kind of supervised learning model. It is used for classification and regression analysis<sup>[a]</sup>.  
+Initially, to understand several important machine learning models, before any real actions taken. Based on the purpose of this project, we have researched for several machine learning models, including SVM (Support Vector Machine), Naïve Bayes and Random Forest. Due to the difference of these models, the main reason to decide the chosen model depends on the specific data entered. First of all, SVM (Support Vector Machine), is a kind of supervised learning model. It is used for classification and regression analysis.  
 Using SVM could help us separate the customers’ data into two huge. Second, the Naïve Bayes model need to calculate the possibility of each potential attributes, which could be used for analysing the weight of some training data. Another model we will use is called Random Forest, which consist of massive decision trees. In the certain condition, customer behaviour will be labelled into numerous categories, so we need the decision trees to decide the various classes of different customers. And then, we could get a more reliable trained model by using Random Forest because of the original drawback of the decision trees.  The individual tree in one Random Forest will use the same machine learning model, but they will be trained by different dataset.
 
-Then, we will use the influence function to compare the result labels of chosen model and the original training data, to fetch the different weight of each attributes. The analyzation process referenced a published paper<sup>[b]</sup>. To put the theory of this paper into practice, we need to learn and sum up technology-related informations, including using scikit-learn package, using Tensorfolw, attacking machine learning with adversarial examples<sup>[c]</sup>.
+Then, we will use the influence function to compare the result labels of chosen model and the original training data, to fetch the different weight of each attributes. The analyzation process referenced a published paper <sup>[1]</sup>. To put the theory of this paper into practice, we need to learn and sum up technology-related informations, including using scikit-learn package, using Tensorfolw, attacking machine learning with adversarial examples <sup>[2]</sup>.
 
 # Reflections and Conclusions
 
@@ -135,3 +135,8 @@ Random forests have been proved that had overfitting problem dealing with classi
 # Project Plan
 
 **Gantt chart**
+
+**References**
+
+`[1] Koh, P. and Liang, P. (2017). Understanding Black-box Predictions via Influence Functions. [online] PMLR. Available at: http://proceedings.mlr.press/v70/koh17a.html.`
+`[2] OpenAI Blog. (2017). Attacking Machine Learning with Adversarial Examples. [online] Available at: https://blog.openai.com/adversarial-example-research`
