@@ -11,3 +11,12 @@ The most important Learning materials for this project is the paper "Understandi
 ### 4.1 Write part of [user stories](https://github.com/cruxyoung/5615_P03B/wiki/User-Stories) for this application.
 ### 4.2 summarize the [Fulfillment of schedule from users’ view](https://github.com/cruxyoung/5615_P03B/blob/Nelson_demo/README.md) to week5.
 ### 4.3 Technical Contribution:I run one example of [SVM-Classifier code](https://github.com/cruxyoung/5615_P03B/tree/Nelson_demo) in my github branch and try to understand the structure of SVMs to prepare to make use of the model in the future.
+# 5 Individual reflections
+## 5.1 Version Control
+Because Bitbucket is limited for the team of seven members,GitHub is the version control tool we choose. GitHub is a good tools to record the whole project and it suits our project. For extreme programming,the version Control is an important point for the success.Now we follow the extreme programming mode and try to finish the work belong to oneself in own branch.Few weeks later,all the outcome will be combined to the master branch.
+## 5.2 Challenge
+Machine learning models and influence function are abstract and no one in our team have studied it before,after take this project we read some basic articles and listen to the online courses.Client provide one latest paper about influence function,it is published in august 2017,no any notes or reading materials relate to this.To understand these concepts and models is hard,but we have solved some puzzles.Our team include seven members,the XP is not so easy to be accepted by all,this is the main challenge for me as I am the serum master in our group.
+## 5.3 Achievements
+After five weeks,I learned some basic concepts and models in machine learning such as SVMs,random forest and know the principals of these.Extreme programming(XP) is an effective way for a group to deal with problems and communicate with each other,I learn the pattern and know what point we should focus when we take one IT project.
+## 5.4 Future work
+Until week 5,we have understood how this system work and we need to make use of machine learning models and influence function in our system to deal with the input data.After the pte-work,we will do the main part of the project.The influence function need to be studied more deeply and the code structure need to be understand completely.
