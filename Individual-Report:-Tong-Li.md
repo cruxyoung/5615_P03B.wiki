@@ -13,6 +13,6 @@ In our project, we need to learn and implement various models of machine learnin
 | Description | Evidence|  
 | --- | --- |  
 |Arrange meeting with group members twice a week, aim to figure out problems, listen to each programmer’s progress and ask coach for help.|N/A|
-|Plan for project time schedule and draw Gantt Chart.| [Gantt Chart1](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%201.png)[Gantt Chart2](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%202.png)|
+|Plan for project time schedule and draw Gantt Chart.| [GanttChart](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%201.png)[Gantt Chart2](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%202.png)|
 
 
