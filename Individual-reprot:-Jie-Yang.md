@@ -14,3 +14,11 @@ Description:<br/>
 2.	For the wiki page of design, it introduces the basic structure of the framework to the other group members so that they know how to use the framework and further do more improvement and development on it<br/>
 3.	Unit test is created for making sure the quality of data input.<br/>
 4.	Acceptance test is created for assessing if the current code can correctly finish the task stated in the user story<br/>
+
+1.2 Non-technical contribution
+
+| No.  | Task Name | Link Evidence |
+| --- | ---| --- |
+|1|Communicate with the author of the given paper|https://github.com/cruxyoung/5615_P03B/wiki/Reply-from-the-author-of-the-paper-about-how-to-run-the-code|
+|2|Study the paper|N/A|
+|3|Set up the environment for running the source code of paper|N/A|
