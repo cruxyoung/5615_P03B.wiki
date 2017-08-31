@@ -1,6 +1,8 @@
-## XP roles and weekly schedule
+## XP roles and overall weekly schedule
 Our group use extreme programming to develop our project. My role in group is researcher. My major responsibility is to research on field which we have never done before. In this project, we are required to interpret a machine learning model, which is a field that we haven’t touched before. Thus, we need to self-study the basic knowledge of machine learning model before we could able to start working on a project. In the first several weeks, I read some articles and enrolled an online course at NetEase online education platform to learn the basic knowledge of machine learning. The I tried to use scikit-learn to implement some popular machine learning model such as random tree. After that, I downloaded the code for paper "Understanding black box predictions via influence function", run it on my laptop and tried to understand it.
 The table below illustrates the personal weekly schedule with relevant evidence. <br />
+
+## Detailed weekly schedule
 | Week | Description |
 | --- | --- |
 | 1-2 | Get in touch with our client |
