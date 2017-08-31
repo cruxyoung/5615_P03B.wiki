@@ -1,11 +1,10 @@
 # Group reflections and conclusions
 ## Challenge
-l   The data of label training have expensive cost
-
-l   The deep and large-scale models are difficult to train
-l   The large-scale distributed computation is complex
-l   The algorithms of black box learning have limitations
-l   The personal intelligence has huge gap with swarm intelligence
+l   The data of label training have expensive cost  
+l   The deep and large-scale models are difficult to train  
+l   The large-scale distributed computation is complex  
+l   The algorithms of black box learning have limitations  
+l   The personal intelligence has huge gap with swarm intelligence  
 ## Limitation
 SVM
 For each mapping function F in the high dimension, there have no suitable methods to determine F, which is the key function. So for those general problems, SVM just turn the difficulty of complexity of high dimensional space into the difficulty of finding key function. Besides, even if the key function has been decided, we need to figure out the quadratic programming while solving the problem of key function, which requires a large amount of storage space. This is also a limitation of SVM.
