@@ -1,7 +1,12 @@
 ## XP roles and weekly schedule
-Our group use extreme programming to develop our project. My role in group is researcher. My major responsibility is to research on field which we have never done before. In this project, we are required to interpret a machine learning model, which is a field that we haven’t touched before. Thus, we need to self-study the basic knowledge of machine learning model before we could able to start working on a project.
+Our group use extreme programming to develop our project. My role in group is researcher. My major responsibility is to research on field which we have never done before. In this project, we are required to interpret a machine learning model, which is a field that we haven’t touched before. Thus, we need to self-study the basic knowledge of machine learning model before we could able to start working on a project. In the first several weeks, I read some articles and enrolled an online course at NetEase online education platform to learn the basic knowledge of machine learning. The I tried to use scikit-learn to implement some popular machine learning model such as random tree. After that, I downloaded the code for paper "Understanding black box predictions via influence function", run it on my laptop and tried to understand it.
+The table below illustrates the personal weekly schedule with relevant evidence.
+| Week | Description |
+| --- | --- |
+|1-2|Get in touch with our client.|
 
-## List of contributions
+
+## List of contributions to the project
 | Contribution | Description |
 | --- | --- |
 |All presentation slides are designed by me|There are two presentations till now. The first is practical presentation, which was presented in week 3; the second one is project demonstration, which was presented in week 5. Both of practical presentation slides and project demonstration slides are designed by me.<br />I had already uploaded these presentation slides on github, it could be downloaded from ZixinCheng_demo branch.<br />[Click here to download presentation slides](https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides)|
