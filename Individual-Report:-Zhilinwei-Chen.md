@@ -19,6 +19,8 @@ The project is using machine learning method to understand customer’s decision
 
 # Reflection
 
+## XP Feedback
+
 ## Challenges
 
 1. Research project is quite different from application project, we must try to understand the related model and main papers first, at least know how to use the model to achieve the goal,
