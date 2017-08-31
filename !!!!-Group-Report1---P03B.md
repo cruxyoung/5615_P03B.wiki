@@ -2,10 +2,10 @@ Group: P03B
 
 | Name | Main Roles | Other Roles | Individual Report Link |
 |:-----------|------------:|:------------:|:------------:|
-| ZHILINWEI CHEN |      Manager |    Tracker, Researcher    | [https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Zixin-Cheng](Zixin Cheng) |
+| ZHILINWEI CHEN |      Manager |    Tracker, Researcher    | ... |
 | XIN LI         |     Customer |    Researcher, Tester     | ... |
 | JIE YANG       |        Coach |    Demo and Poster, Tester| ... |
-| ZIXIN CHENG    |   Researcher |    Structure Designer     | ... |
+| ZIXIN CHENG    |   Researcher |    Structure Designer     | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Individual-Report:-Zixin-Cheng'>CZX</a> |
 | TIANCHEN MA    |    Doomsayer |    Github Experts         | ... |
 | NELSON         |   EX Experts |    Tracker, Researcher    | ... |
 | TONG LI        |      Tracker |    Researcher             | ... |
