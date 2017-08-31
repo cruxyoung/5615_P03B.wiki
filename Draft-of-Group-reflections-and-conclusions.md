@@ -1,4 +1,4 @@
-Group reflections and conclusions
+#Group reflections and conclusions#
 Challenge
 l   The data of label training have expensive cost
 l   The deep and large-scale models are difficult to train
@@ -16,5 +16,3 @@ Naïve Bayes
 3. Naïve Bayes set up based on conditional independence hypothesis, but in real situation, it is very difficult to be completely independent.
 
 Gantt Chart
-![plan_Gantt Chart 1](https://github.com/cruxyoung/5615_P03B/blob/Tong_demos/Img/Gantt Chart 1.png)
-![plan_gantt1](https://github.com/cruxyoung/5615_P03B/blob/Tong_demos/Img/Gantt Chart 2.png)
