@@ -1,9 +1,10 @@
-> unikey: xili9459.       SID: 460179430
+> Unikey: xili9459.       
+>SID: 460179430.
 
-# 1.Team Role
+# 1. Team Role
 My main role in our team is customer. All of us also are researcher and tester because our project is a research project, we should do more research about this project and learn more related knowledge and technology.
 
-# 2.Contributions
+# 2. Contributions
 
 ##  2.1 The non-technical contribution
 
@@ -36,13 +37,15 @@ Because our project is a research project, we should do a large amount of resear
 (10) I learned the tensorflow by myself and watch the tutorial. I have installed the visualenv and created a visual environment for tensorflow. Additionally, I learned the basic usage of tensorflow module and knowed how to code the structure of tensorflow neural net.
 
 ## 2.3 The list of contributions and evidence
+The No. of the contributions is from (1) to (10), which is corresponding with the contributions above.
+
 | Schedule | No. | Description | Evidence Link |
 |:-----------|:------------|:------------|:------------|
-| week2 | (1); (2) |1. Conclude the project background; <br />2. Define the project tasks; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks">View the project background</a><br/> <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks "> View the project tasks</a>
-| week3 | (3); (4); (5) | 1. Define the user roles; <br/>2. Understand the different roles in XP; <br/>3. Start to write the user stories; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Roles"> View the user roles</a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm"> View roles in XP</a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm "> View the concept of user story</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Stories "> View user stories of our project</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/Influence%20function.pdf "> View the study notes of influence function paper</a>
-| week4&5 | (6); (7); (8); <br/>(9); (10) | 1. Understand the tensorflow and run an example; <br/>2. Learn the Radom Forest model; <br/>3. Learn the scikit-learn and implement “KNeighboursClassifier” model; <br/>4. Debug the “Influence function” source code | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Tensorflow"> View the tensorflow material</a><br/><a href="http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html"> View the random forest material</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py "> View the tensorflow example code</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py"> View the scikit-learn code</a><br/><a href="https://github.com/cruxyoung/5615_P03B/tree/Xin-Li_demo/influence-release/scripts"> View the Influence function code</a>
+| week2 | (1); (2) |1. Conclude the project background; <br />2. Define the project tasks; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks">View the project background;</a><br/> <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks "> View the project tasks.</a>
+| week3 | (3); (4); (5) | 1. Define the user roles; <br/>2. Understand the different roles in XP; <br/>3. Start to write the user stories; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Roles"> View the user roles;</a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm"> View roles in XP;</a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm "> View the concept of user story;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Stories "> View user stories of our project;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/Influence%20function.pdf "> View the study notes of influence function paper.</a>
+| week4&5 | (6); (7); (8); <br/>(9); (10) | 1. Understand the tensorflow and run an example; <br/>2. Learn the Radom Forest model; <br/>3. Learn the scikit-learn and implement “KNeighboursClassifier” model; <br/>4. Debug the “Influence function” source code | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Tensorflow"> View the tensorflow material;</a><br/><a href="http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html"> View the random forest material;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py "> View the tensorflow example code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py"> View the scikit-learn code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/tree/Xin-Li_demo/influence-release/scripts"> View the Influence function code.</a>
 
-# 3.Challenges and solutions
+# 3. Challenges and solutions
 
 ## 3.1 Challenges
 (a) We choose the Python language as the developing language, because it is the most popular language in machine learning. While I have not known about and never used this language, so it will be hard for me to learn machine learning at the beginning.
@@ -56,14 +59,14 @@ Because our project is a research project, we should do a large amount of resear
 <a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/Python_Basic.pdf"> Click here to view the study notes of python.</a>
 
 
-# 5.Achievements
+# 4. Achievements
 (a) I have known the problem and tasks of our project;
 
 (b) I have been familiar with the scikit-learn and tensorflow;
 
 (c) I have relatively understood the paper “Understanding Black-box Predictions via Influence Functions”.
 
-# 6.Work Plan in the rest weeks
+# 5. Work Plan in the rest weeks
 (a) Focus on the visualization of the output from model;
 
 (b) Combine ‘influence function’ to our models to optimize the data analysis.
