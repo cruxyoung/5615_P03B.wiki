@@ -5,7 +5,7 @@ The table below illustrates the personal weekly schedule with relevant evidence.
 ## Weekly schedule with evidence
 | Week | Description | Evidence|
 | --- | --- | --- |
-| 1-2 |Get in touch with our client. <br />Learn basic knowledges of machine learning. <br />Project kick-off meeting.<br /> Read papers that provided by client| Articles that I read: [Click here to view the article link](https://github.com/cruxyoung/5615_P03B/wiki/Articles-for-Machine-learning)|
+| 1-2 |Get in touch with our client. <br />Learn basic knowledges of machine learning. <br />Project kick-off meeting.<br /> Read papers that provided by client| Articles that I read: <br />[Click here to view the article link](https://github.com/cruxyoung/5615_P03B/wiki/Articles-for-Machine-learning)<br /> Paper that I read: <br />[Click here to view the paper](https://arxiv.org/pdf/1703.04730.pdf)<br />Evidence that I finished an online course: <br />[Click here to view the picture](https://github.com/cruxyoung/5615_P03B/blob/ZixinCheng_demo/Evidence/Online%20course.png)|
 
 
 ## List of contributions to the project
