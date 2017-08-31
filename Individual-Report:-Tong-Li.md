@@ -5,5 +5,7 @@ In our project, we need to learn and implement various models of machine learnin
 # Individual work  
 | Description | Evidence|  
 | --- | --- |  
-|Do research online and read relevant articles to study Machine Learning|[Machine Learning 1](http://ml.memect.com/article/machine-learning-guide.html)  [Machine Learning 2](http://open.163.com/special/opencourse/machinelearning.html)  [Machine Learning 3](http://blog.csdn.net/ritterliu/article/details/54821300) <br />
+|Do research online and read relevant articles to study Machine Learning|[Machine Learning 1](http://ml.memect.com/article/machine-learning-guide.html)  [Machine Learning 2](http://open.163.com/special/opencourse/machinelearning.html)  [Machine Learning 3](http://blog.csdn.net/ritterliu/article/details/54821300) <br /> |  
+|Models Limitation Study (SVM, Random Forests, Naïve Bayes)|[SVM Learning](http://blog.csdn.net/fengzhizizhizizhizi/article/details/23911699) [Random Forests Learning](http://www.cnblogs.com/hrlnw/p/3850459.html) [Naive Bayes](http://blog.csdn.net/u013802188/article/details/40342891) |
+
 
