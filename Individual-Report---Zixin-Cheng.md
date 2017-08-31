@@ -1,3 +1,6 @@
+## XP roles and weekly schedule
+Our group use extreme programming to develop our project. My role in group is researcher. My major responsibility is to research on field which we have never done before. In this project, we are required to interpret a machine learning model, which is a field that we haven’t touched before. Thus, we need to self-study the basic knowledge of machine learning model before we could able to start working on a project.
+
 ## List of contributions
 | Contribution | Description |
 | --- | --- |
