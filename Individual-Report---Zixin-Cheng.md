@@ -3,7 +3,7 @@ Our group use extreme programming to develop our project. My role in group is re
 The table below illustrates the personal weekly schedule with relevant evidence. <br />
 | Week | Description |
 | --- | --- |
-|1-2|Get in touch with our client.|
+| 1-2 | Get in touch with our client |
 
 
 ## List of contributions to the project
