@@ -1,6 +1,7 @@
 # Group reflections and conclusions
 ## Challenge
 l   The data of label training have expensive cost
+
 l   The deep and large-scale models are difficult to train
 l   The large-scale distributed computation is complex
 l   The algorithms of black box learning have limitations
