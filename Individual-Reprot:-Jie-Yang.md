@@ -28,7 +28,7 @@ Description:<br/>
 2.	The paper we got is a latest paper published in the last month. When facing such a newest research, I spent many times try to understand the logic and the knowledge of machine learning.<br/>
 3.	Before communicating with the author, setting up the environment is very annoying and consumed me lots of time.<br/>
 
-2.	Individual reflections<br/>
+2 Individual reflections<br/>
 2.1	Version control<br/>
 The version control is done by git. And for hosting the code, we use github to store the source code. The reason of not using bitbucket is simply because bitbucket does not offer free usage if a team has more than six group members. Version control is very important when many people are contributing to a same repo at the same time. We could do better if we release the finished version at each stage to the master branch and then we could have a more official log of the version.
 2.2	XP<br/>
