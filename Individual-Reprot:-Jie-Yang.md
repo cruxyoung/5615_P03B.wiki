@@ -30,7 +30,7 @@ Description:<br/>
 
 2 Individual reflections<br/>
 2.1	Version control<br/>
-The version control is done by git. And for hosting the code, we use github to store the source code. The reason of not using bitbucket is simply because bitbucket does not offer free usage if a team has more than six group members. Version control is very important when many people are contributing to a same repo at the same time. We could do better if we release the finished version at each stage to the master branch and then we could have a more official log of the version.
+The version control is done by git. And for hosting the code, we use github to store the source code. The reason of not using bitbucket is simply because bitbucket does not offer free usage if a team has more than six group members. Version control is very important when many people are contributing to a same repo at the same time. We could do better if we release the finished version at each stage to the master branch and then we could have a more official log of the version.<br/>
 2.2 XP<br/>
 As a coach in XP programming process, I learn how to use the scikit-learn first and transfer the tutorial into a little demo for other group members to understand the library quicker. And for some team members with no experience of coding in python, I provide the help to them.<br/>
 2.3	Challenges<br/>
