@@ -31,7 +31,7 @@ Description:<br/>
 2 Individual reflections<br/>
 2.1	Version control<br/>
 The version control is done by git. And for hosting the code, we use github to store the source code. The reason of not using bitbucket is simply because bitbucket does not offer free usage if a team has more than six group members. Version control is very important when many people are contributing to a same repo at the same time. We could do better if we release the finished version at each stage to the master branch and then we could have a more official log of the version.
-2.2	XP<br/>
+2.2 XP<br/>
 As a coach in XP programming process, I learn how to use the scikit-learn first and transfer the tutorial into a little demo for other group members to understand the library quicker. And for some team members with no experience of coding in python, I provide the help to them.<br/>
 2.3	Challenges<br/>
 In the last sprint, during the development, the most important challenge is that none of us has any experience in machine learning before. So when learning the paper, I face many formulas those I do not the meaning. But to finish the final use story in which we are required to apply the paper to our framework, I have to understand the meaning and learning how to use it and implement it in the code. So I focus on another user story that requires us to integrate a framework and develop the current one to reduce the work amount in the next several sprints.<br/>
