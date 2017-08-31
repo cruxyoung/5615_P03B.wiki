@@ -7,12 +7,13 @@ In our project, we need to learn and implement various models of machine learnin
 | --- | --- |  
 |Do research online and read relevant articles to study Machine Learning|[Machine Learning 1](http://ml.memect.com/article/machine-learning-guide.html)  [Machine Learning 2](http://open.163.com/special/opencourse/machinelearning.html)  [Machine Learning 3](http://blog.csdn.net/ritterliu/article/details/54821300) <br /> |  
 |Models Limitation Study (SVM, Random Forests, Naïve Bayes)|[SVM Learning](http://blog.csdn.net/fengzhizizhizizhizi/article/details/23911699) [Random Forests Learning](http://www.cnblogs.com/hrlnw/p/3850459.html) [Naive Bayes Learning](http://blog.csdn.net/u013802188/article/details/40342891) |  
-|Influence function study| [Influence paper](https://worksheets.codalab.org/worksheets/0x2b314dc3536b482dbba02783a24719fd/) [code] (https://github.com/kohpangwei/influence-release/)|  
+|Influence function study| [Influence paper](https://worksheets.codalab.org/worksheets/0x2b314dc3536b482dbba02783a24719fd/) [code]
+ (https://github.com/kohpangwei/influence-release/) |  
 
 # Individual contributions
 | Description | Evidence|  
 | --- | --- |  
 |Arrange meeting with group members twice a week, aim to figure out problems, listen to each programmer’s progress and ask coach for help.|N/A|
-|Plan for project time schedule and draw Gantt Chart.| [Gantt Chart1](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%201.png) [Gantt Chart2](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%202.png)|
+|Plan for project time schedule and draw Gantt Chart.| [Gantt Chart1](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%201.png)  [Gantt Chart2](https://github.com/cruxyoung/5615_P03B/blob/Tong_demo/Img/Gantt%20Chart%202.png)|
 
 
