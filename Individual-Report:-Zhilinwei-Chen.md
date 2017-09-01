@@ -8,7 +8,15 @@
 
 My role is Manager and Tracker.<br/>
 The project is using machine learning method to understand customer’s decision behaviour. Then, take the chosen model as black box, and combine it with Influence Functions Model to analyse the weight of various training data sets.
-**As a manager and tracker**, I schedule the team in several parts, plans have been recorded in Wiki, and using the XP process. **As researcher**, I have already explained the main theories we would like to choose, and summarised the understanding of two papers given by our client. **As programmer**, I have run the example training data set into the model already, and have interpreted the original machine learning code with teammate. I pay more attention to the model we need to understand, the random forest model. **As report writer**, I am charge of the information research related part in report 1, which demonstrates some essential knowledge for our team to learn and understand. Additionally, I explain the importance of influence functions for this project, which is also emphasised by our client. And the all record is shown on the table below:
+**As a manager and tracker**, I schedule the team in several parts, plans have been recorded in Wiki, and using the XP process. 
+
+**As researcher**, I have already explained the main theories we would like to choose, and summarised the understanding of two papers given by our client. 
+
+**As programmer**, I have run the example training data set into the model already, and have interpreted the original machine learning code with teammate. I pay more attention to the model we need to understand, the random forest model. 
+
+**As report writer**, I am charge of the information research related part in report 1, which demonstrates some essential knowledge for our team to learn and understand. Additionally, I explain the importance of influence functions for this project, which is also emphasised by our client. 
+
+And the all record is shown on the table below:
 
 | TimeLine | Task | Tech Contribution Link | Non-Tech Contribution Link |
 |:-----------|:------------|:------------:|:------------:|
@@ -20,6 +28,8 @@ The project is using machine learning method to understand customer’s decision
 # Reflection
 
 ## XP Feedback
+
+I found myself agreeing with the pair programming in this project, however, the fundamental problem of measuring success still stands. We do not have empirical data or instructions on our projects, which means it is hard to exactly use the agile process. Though, I still try to utilise some principles of XP theory, for example, I build some "success stories" and discuss them with whole team, and then we decided some essential points for measuring our project finally. For instance, separating the task or the integration to several steps, analyse the correctness of input, validating the performance of model in black-box with static parameters in order to combine model and influence function instead of truly mastering the model, and comparing the final result with raw input data to estimate the function well or not.
 
 ## Challenges
 
