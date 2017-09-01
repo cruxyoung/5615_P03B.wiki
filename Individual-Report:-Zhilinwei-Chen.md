@@ -8,6 +8,7 @@
 
 My role is Manager and Tracker.<br/>
 The project is using machine learning method to understand customer’s decision behaviour. Then, take the chosen model as black box, and combine it with Influence Functions Model to analyse the weight of various training data sets.
+
 **As a manager and tracker**, I schedule the team in several parts, plans have been recorded in Wiki, and using the XP process. 
 
 **As researcher**, I have already explained the main theories we would like to choose, and summarised the understanding of two papers given by our client. 
