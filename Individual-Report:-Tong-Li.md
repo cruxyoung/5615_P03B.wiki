@@ -1,3 +1,6 @@
+Name: Tong Li  
+SID: 450541227  
+
 # XP Roles  
 Our group use extreme programming to develop our project. My main role in group is Tracker, and also do some research as a researcher. The responsibilities of a tracker are with around a time or two a week, asks each programmer how he’s going, listens to the answer, takes action if things seem to be going off track. Making actions such as setting up a meeting with customer, asking coach or another programmer to help.  
 In our project, we need to learn and implement various models of machine learning. As a tracker, I arrange the time and frequency with project manager to communicate with client and group members. We contact with client once a fortnight at Thursday morning and the group meeting hold twice a week, at Monday afternoon and Thursday afternoon. In the first several weeks of group meeting, each programmer shares their experience and understanding of machine learning after researching. We raise our confusion and discuss all together to solve the problem.  
