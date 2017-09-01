@@ -6,7 +6,7 @@
 
 # Role and Contribution
 
-My role is Manager and Tracker.<br/>
+My role is <u>Manager and Tracker</u>.<br/>
 The project is using machine learning method to understand customer’s decision behaviour. Then, take the chosen model as black box, and combine it with Influence Functions Model to analyse the weight of various training data sets.
 
 **As a manager and tracker**, I schedule the team in several parts, plans have been recorded in Wiki, and using the XP process. 
