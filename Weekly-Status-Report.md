@@ -49,22 +49,22 @@ Wrap up: reports, develop interface/documentations
 **Week2,3 (10 Aug - 17 Aug, 1st meeting with client)**, <br/>
 every member reads essential papers giving by client, and communicates with problems.
 
-Delivery: n/a, report the understanding as a group in next client meeting.
+**Delivery**: n/a, report the understanding as a group in next client meeting.
 
-Issues: research project, cannot absolutely using eXtreme Programming process.
+**Issues**: research project, cannot absolutely using eXtreme Programming process.
 
-Risk: the basic requirements for interpretation machine learning related paper are too difficult.
+**Risk**: the basic requirements for interpretation machine learning related paper are too difficult.
 
 ---
 
 **Week4 (18 Aug - 24 Aug)**, <br/>
 mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
 
-Delivery: A demo based on regression model with machine learning framework.
+**Delivery**: A demo based on regression model with machine learning framework.
 
-Issues: We cannot choose and adjust the parameters inside the machine learning model.
+**Issues**: We cannot choose and adjust the parameters inside the machine learning model.
 
-Risk: n/a, clients told us that we could ignore the parameters, only use the model as a black box.
+**Risk**: n/a, clients told us that we could ignore the parameters, only use the model as a black box.
 
 ---
 
@@ -76,10 +76,10 @@ get familiar with the paper, `Understanding Black-box Predictions via Influence 
 **Week5 (28 Aug - 2 Sep)**, <br/>
 team check the first report content, and finish the individual and group report.
 
-Delivery: Run and test the origin code of "influence functions" paper.
+**Delivery**: Run and test the origin code of "influence functions" paper.
 
-Issues: How to implement the black-model we choose and the functions code.
+**Issues**: How to implement the black-model we choose and the functions code.
 
-Risk: Can not ensure the quality of results of visualisation.
+**Risk**: Can not ensure the quality of results of visualisation.
 
 ---
