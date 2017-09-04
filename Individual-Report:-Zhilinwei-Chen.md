@@ -21,7 +21,7 @@ And the all record is shown on the table below:
 
 | TimeLine | Task | Tech Contribution Link | Non-Tech Contribution Link |
 |:-----------|:------------|:------------:|:------------|
-| week2 | 1. Set up basic rules and responsibilities for each members<br/> 2. Arrange the meeting time(group & Group kick-off)<br/> 3. Study and write personal opinions about machine learning | n/a | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Team-Schedule">Time Schedule Record and Roles Allocate</a>
+| week2 | 1. Set up basic rules and responsibilities for each members<br/> 2. Arrange the meeting time(group & Group kick-off)<br/> 3. Study and write personal opinions about machine learning | n/a | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Team-Schedule">Weekly Status Report and Roles Allocate</a>
 | week3 | 1. Learn the decision trees<br/>2. Learn the Random Forest<br/>3. Run the exam code of decision trees and random forest<br/>4. Learn the visualisation of machine learning  | <a href="https://github.com/cruxyoung/5615_P03B/blob/Max_demos/Scikit-Learn/Random_Forest.py">1. Random Forest Code</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Max_demos/Scikit-Learn/scikit_learn_practice.py">2. Decision Tree and visualise it</a> | n/a
 | week4 | 1. Write the summary of two papers for team<br/>2.Start to know Influence Functions| n/a |<a href="https://github.com/cruxyoung/5615_P03B/wiki/Summary-of-two-papers">Summary of 2 Paper</a>
 | week5 | 1. Better understand integration of influence function and 3 models<br/>2. Write the visualisation demo | <a href="https://github.com/cruxyoung/5615_P03B/blob/Max_demos/Scikit-Learn/test.py">Visualisation Demo</a> | n/a
