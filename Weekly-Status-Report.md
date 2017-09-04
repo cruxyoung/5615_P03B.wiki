@@ -1,7 +1,23 @@
-## **MEETING TIME**
+
+**MEETING TIME*
+
 **Team Meeting** in Thursday morning every week (3 times already)
 
 **Client Meeting** in Wednesday every two weeks (2 times already, changed from Thursday to Wednesday)
+
+### Team Role Plan (Week2 - Week5)
+
+all members participate in _programming_ and document _writing_.
+
+| Name | Main Roles | Other Roles |
+|:-----------|------------:|:------------:|
+| ZHILINWEI CHEN |      Manager |    Tracker, Researcher     
+| XIN LI         |     Customer |    Researcher, Tester    
+| JIE YANG       |        Coach |    Demo and Poster, Tester     
+| ZIXIN CHENG    |   Researcher |    Structure Designer      
+| TIANCHEN MA    |    Doomsayer |    Github Experts    
+| NELSON         |   EX Experts |    Tracker, Researcher
+| TONG LI        |      Tracker |    Researcher
 
 # Project Plan
 
@@ -30,42 +46,40 @@ Wrap up: reports, develop interface/documentations
 
 ---
 
-**10 Aug - 17 Aug (week2, 1st meeting with client)**, every member reads essential papers giving by client, and communicates with problems.
+**Week2,3 (10 Aug - 17 Aug, 1st meeting with client)**, <br/>
+every member reads essential papers giving by client, and communicates with problems.
 
-Delivery:
+Delivery: n/a, report the understanding as a group in next client meeting.
 
-Issues:
+Issues: research project, cannot absolutely using eXtreme Programming process.
 
-Risk:
+Risk: the basic requirements for interpretation machine learning related paper are too difficult.
 
 ---
 
-**18 Aug - 24 Aug (week3)**, 
+**Week4 (18 Aug - 24 Aug)**, <br/>
 mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
 
-Delivery:
+Delivery: A demo based on regression model with machine learning framework.
 
-Issues:
+Issues: We cannot choose and adjust the parameters inside the machine learning model.
 
-Risk:
+Risk: n/a, clients told us that we could ignore the parameters, only use the model as a black box.
 
 ---
 
-**24 Aug (week4, 2nd meeting with client)**, 
+**24 Aug (Week4, 2nd meeting with client)**, <br/>
 get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
 
-**28 Aug - 2 Sep (week5)**, team check the first report content, and finish the individual and group report.
+---
 
+**Week5 (28 Aug - 2 Sep)**, <br/>
+team check the first report content, and finish the individual and group report.
 
-### Team Role Plan
-all members participate in _programming_ and document _writing_.
+Delivery: Run and test the origin code of "influence functions" paper.
 
-| Name | Main Roles | Other Roles |
-|:-----------|------------:|:------------:|
-| ZHILINWEI CHEN |      Manager |    Tracker, Researcher     
-| XIN LI         |     Customer |    Researcher, Tester    
-| JIE YANG       |        Coach |    Demo and Poster, Tester     
-| ZIXIN CHENG    |   Researcher |    Structure Designer      
-| TIANCHEN MA    |    Doomsayer |    Github Experts    
-| NELSON         |   EX Experts |    Tracker, Researcher
-| TONG LI        |      Tracker |    Researcher
+Issues: How to implement the black-model we choose and the functions code.
+
+Risk: Can not ensure the quality of results of visualisation.
+
+---
