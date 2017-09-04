@@ -40,7 +40,8 @@ Risk:
 
 ---
 
-**18 Aug - 24 Aug (week3)**, mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
+**18 Aug - 24 Aug (week3)**, 
+mainly build the environment for machine learning, and know more about three main models, such as SVM, Naïve Bayes, Random Forest.
 
 Delivery:
 
@@ -50,7 +51,8 @@ Risk:
 
 ---
 
-**24 Aug (week4, 2nd meeting with client)**, get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
+**24 Aug (week4, 2nd meeting with client)**, 
+get familiar with the paper, `Understanding Black-box Predictions via Influence Functions` each team member writes draft for report 1, Jie is charge of the demostration in week5.
 
 **28 Aug - 2 Sep (week5)**, team check the first report content, and finish the individual and group report.
 
