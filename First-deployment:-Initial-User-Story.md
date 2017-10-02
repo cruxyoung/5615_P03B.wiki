@@ -9,4 +9,19 @@ In the source code of the paper, the input training data is image so it is diffi
 ### Interpreting
 It is difficult to interpret a user model initially since it can only be done by doing lots of the questionnaire. Questionnaire always consume lots of time and money and the correctness of returned data is not all trustful. But with the help of influence function. We can not only train the model and make it indicate the users decision, but also find out their behaviour pattern by putting the attention on data sets those have the largest influence on the training result. In our project, it is done by using the smooth hinge to compute the influence function. The result of experiment is shown in 
  [https://github.com/cruxyoung/5615_P03B/wiki/The-relationship-between-influence-and-Euclidean-distance-based-on-own-'supermarket.csv'-set](https://github.com/cruxyoung/5615_P03B/wiki/The-relationship-between-influence-and-Euclidean-distance-based-on-own-'supermarket.csv'-set).  
-.
+
+### Code Usage
+To view the computation of influence function, you can start from main.py and input influ_fig when required to input a command.
+Or you can also run the[ rbf_test.py](https://github.com/cruxyoung/5615_P03B/blob/Jie_demos/scripts/rbf_test.py)
+
+### Running Environment
+* sklearn
+* pandas
+* numpy
+* scipy
+* tensorflow
+* keras
+* spacy
+* h5py
+* Matplotlib
+* Seaborn
