@@ -1,17 +1,10 @@
-First Part
-
 Introduction to the overall work
 Mathematical expression of basic concepts of machine learning
-
-Second Part
-
 Influence Function Algorithm (second order differential and strong convex conditions)
 Influence Function (second order optimization technique)
 HVPs
 Conjecture Gradient Method
 Stochastic estimation
-
-Third Part
 
 Influence Function extends to non-differentiable and non-convex models
 Influence Application
