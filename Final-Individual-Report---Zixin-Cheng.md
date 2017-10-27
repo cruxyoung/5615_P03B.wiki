@@ -1,2 +1,1 @@
-# Final individual report - Zixin Cheng
-## XP roles and respobsibilities
+## XP roles and responsibilities
