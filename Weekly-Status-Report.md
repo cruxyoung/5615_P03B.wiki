@@ -122,20 +122,36 @@ Initial deployment for client
 
 **Delivery**: Implementation of whole system instead of only using console to run the paper code, and client agreed the plan.
 
-**Issues**: We cannot understand the math principle behind the paper, so client explained it for us.
+**Issues**: We cannot understand the math principle behind the paper, so client explained it for us partly.
 
 **Risk**: n/a
 
 ---
 
 **Week10 (9 - 15 Sep)**
+Integrate whole project as a package, required by client. And write the related technical instruction for client to ensure they can run our sample code.
+
+**Delivery**: System integration and readme text file.
+
+**Issues**: Many environment we should mention instead let client to figure it out.
+
+**Risk**: Still stick with the visualisation.
 
 ---
 
 **Week11 (16 - 22 Sep, Final Client Meeting)**
+Final Meeting with client, hand over the whole program and documentation and should get the feedback from client.
+
+**Delivery**: Final program and documents.
+
+**Issues**: n/a
+
+**Risk**: n/a
 
 ---
 
 **Week12 (23 - 29 Sep) **
+All team member focus on class report, sum up the experience and reflection. And also record a demo.
 
+**Delivery**: Final group report, Final individual report, Final Demo.
 ---
