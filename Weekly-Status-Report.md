@@ -73,7 +73,7 @@ get familiar with the paper, `Understanding Black-box Predictions via Influence 
 
 ---
 
-**Week5 (28 Aug - 2 Sep)**, <br/>
+**Week5 (28 Aug - 3 Sep)**, <br/>
 team check the first report content, and finish the individual and group report.
 
 **Delivery**: Run and test the origin code of "influence functions" paper.
@@ -81,5 +81,61 @@ team check the first report content, and finish the individual and group report.
 **Issues**: How to implement the black-model we choose and the functions code.
 
 **Risk**: Can not ensure the quality of results of visualisation.
+
+---
+
+**Week6 (4 - 10 Sep)**
+Configure the paper's environment, and embedding customer's data into the influence function code of the paper.
+
+**Delivery**: Initial standardise the data from our client, make it fit the model algorithm
+
+**Issues**: Coding environment depends on the PC, our team have different types of computers, so we decide to run in the linux OS, to ensure the compatibility.
+
+**Risk**: It would cost too much time to figure all out, which would influence whole project schedule.
+
+---
+
+**Week7 (11 - 17 Sep, 3d Client Meeting)**
+Still figure out the environment configuration, and also try to analyze the example data from client.
+
+**Delivery**: Partly completed the environment, and we could run the the code with our data.
+
+**Issues**: However, the result is not good enough to explain the model we choose, which is regard as 'A Customer'.
+
+**Risk**: Solve the visualisation problem will takes more time than planning.
+
+---
+
+**Week8 (18 - 24 Sep)**
+First version implementation from our team, to discuss the related work, get the feedback from client.
+
+**Delivery**: Client ask to pay more attention to the visualisation of the 'customer' result, ignoring the percentage of accuracy.
+
+**Issues**: Test more models on the influence functions, which would make visualisation complicated.
+
+**Risk**: Visualisation programming and perform better.
+
+---
+
+**Week9 (2 - 8 Oct, 4th Client Meeting)**
+Initial deployment for client
+
+**Delivery**: Implementation of whole system instead of only using console to run the paper code, and client agreed the plan.
+
+**Issues**: We cannot understand the math principle behind the paper, so client explained it for us.
+
+**Risk**: n/a
+
+---
+
+**Week10 (9 - 15 Sep)**
+
+---
+
+**Week11 (16 - 22 Sep, Final Client Meeting)**
+
+---
+
+**Week12 (23 - 29 Sep) **
 
 ---
