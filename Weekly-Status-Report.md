@@ -19,6 +19,20 @@ all members participate in _programming_ and document _writing_.
 | NELSON         |   EX Experts |    Tracker, Researcher
 | TONG LI        |      Tracker |    Researcher
 
+### Team Role Plan (Week6 - Week12)
+
+all members participate in _programming_ and document _writing_.
+
+| Name | Main Roles | Other Roles |
+|:-----------|------------:|:------------:|
+| ZHILINWEI CHEN |      Manager |    Researcher     
+| XIN LI         |   Researcher |    Researcher, Tester    
+| JIE YANG       |        Coach |    Github Experts     
+| ZIXIN CHENG    |     Customer |    Researcher  
+| TIANCHEN MA    |   EX Experts |    Tracker
+| NELSON         |    Doomsayer |    Tester, Researcher
+| TONG LI        |      Tracker |    Structure Designer
+
 # Project Plan
 
 Week 1-2: <br/>
