@@ -18,7 +18,6 @@ The unit test code has four functions, the table below illustrates the effect fo
 
 | Function | Description  |
 | --- | --- |
-
 |test_load_data|Test whether our program could load external dataset correctly.|
 |test_convert|Test whether our program could correctly convert the data from original data format to data format we defined.|
 |test_cal_influence|Test the usability of influence function calculation module.|
