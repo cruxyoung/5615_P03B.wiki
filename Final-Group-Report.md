@@ -72,7 +72,7 @@ This will generate the plot again if you are not satisfied with the automaticall
 
 ## Technical Superiority
 
-### tensorflow-gpu
+### Tensorflow-gpu
 In our project, we use tensorflow as the basic machine learning framework instead of scikit-learn, which is more complicated but the advantage is that tensorflow support not only CPU but also GPU. So with the help of CUDA platform and CNN kit from NVIDIA, the tensorflow could finish the training and influence function calculating in a much faster speed. 
 
 ## Potential Value of This Product
@@ -92,13 +92,17 @@ Our program use scikit-learn as machine learning framework. This is a requiremen
 The data visualization framework that we used called matplotlib. Although the most popular data visualization framework in data analysis field is d3.js, but we decide not to use it. The reason is that d3.js does not natively support python, and we are required to export all generated data to d3js script before the d3js script generation diagrams. Such operation will significantly influence the running performance of our program. Thus, we decide to use matplotlib, which is one of the most popular python data visualization framework, to visualize our data. 
 
 The links below are the articles that we researched before we made this decision:
+
 <a href='https://github.com/cruxyoung/5615_P03B/wiki/Are-there-any-python-libraries-that-compare-to-d3.js-in-the-variety-and-quality-of-data-visualizations-they-can-produce%3F'>Are-there-any-python-libraries-that-compare-to-d3</a>
+
 <a href='https://groups.google.com/a/continuum.io/forum/#!topic/bokeh/xaGsrSc0nW4'>Deciding between Python Bokeh or d3,js for a project</a>
 
 The data processing package that we used called pandas. Pandas is a data processing framework that designed for big data analysis, which is suitable for our project. Our program need to process a large amount (usually millions of lines) of data. Pandas provide a series of high-performance data processing APIs to ensure the high-effectiveness data-processing process. 
 
 The links below are the articles that we researched before we decide to use pandas:
+
 <a href='https://tomaugspurger.github.io/modern-4-performance.html'>modern-4-performance</a>
+
 <a href='http://gouthamanbalaraman.com/blog/numpy-vs-pandas-comparison.html'>numpy-vs-pandas-comparison</a>
 
 ### Unit test
