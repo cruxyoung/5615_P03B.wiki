@@ -26,8 +26,8 @@ all members participate in _programming_ and document _writing_.
 | Name | Main Roles | Other Roles |
 |:-----------|------------:|:------------:|
 | ZHILINWEI CHEN |      Manager |    Researcher     
-| XIN LI         |   Researcher |    Researcher, Tester    
-| JIE YANG       |        Coach |    Github Experts     
+| XIN LI         |   Researcher |    Tester    
+| JIE YANG       |        Coach |    Github Experts, Tester     
 | ZIXIN CHENG    |     Customer |    Researcher  
 | TIANCHEN MA    |   EX Experts |    Tracker
 | NELSON         |    Doomsayer |    Tester, Researcher
