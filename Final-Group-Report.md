@@ -81,11 +81,18 @@ In our project, we use tensorflow as the basic machine learning framework instea
 
 ## Information Research and Literature
 
-We try to learn and understand some of the several important machine learning model, and then choose what kind of model for analysis, in essence, each of the training model as a customer individual, and then the model analysis is the customer Of the analysis, in order to produce practical significance[1]. For this purpose, we have studied several machine learning models, including SVM and random forests. Because of the differences in these models, the main reason for determining the selected model depends on the specific data entered. First, SVM is a supervised learning model. For classification and regression analysis. Using SVM can help us divide our customers' data into two parts. Second, the naive Bayesian model needs to calculate the probability of each potential attribute, which can be used to analyse the weight of some training data. Another model we will use is called a random forest, consisting of a large number of decision trees. Under certain conditions, customer behaviour will be divided into multiple categories, so we need a decision tree to determine the different categories of different customers. 
+### Main Research
+
+We try to learn and understand some of the several important machine learning model, and then choose what kind of model for analysis, in essence, each of the training model as a customer individual, and then the model analysis is the customer Of the analysis, in order to produce practical significance <sup>[1]</sup>. For this purpose, we have studied several machine learning models, including SVM and random forests. Because of the differences in these models, the main reason for determining the selected model depends on the specific data entered. First, SVM is a supervised learning model. For classification and regression analysis. Using SVM can help us divide our customers' data into two parts. Second, the naive Bayesian model needs to calculate the probability of each potential attribute, which can be used to analyse the weight of some training data. Another model we will use is called a random forest, consisting of a large number of decision trees. Under certain conditions, customer behaviour will be divided into multiple categories, so we need a decision tree to determine the different categories of different customers. 
 
 Then, due to the original shortcomings of the decision tree, we can use a random forest to obtain a more reliable training model. Individual trees in a random forest will use the same machine learning model, but they will be trained by different data sets.
 
-Later, we use the influence function to compare the results of the selected model label and the original training data to obtain the different weights of each attribute, representing the weight of each customer's behaviour[2]. The entire analysis process references and uses a published paper <sup>[3]</sup>. In order to put this theory into practice, we need to learn and summarise the technology-related information [4].
+Later, we use the influence function to compare the results of the selected model label and the original training data to obtain the different weights of each attribute, representing the weight of each customer's behaviour <sup>[2]</sup>. The entire analysis process references and uses a published paper <sup>[3]</sup>. In order to put this theory into practice, we need to learn and summarise the technology-related information <sup>[4]</sup>.
+
+### Software And Extreme Programming
+
+For XP part, there are two main ways to use the methodology. The first way was by direct observation of the developers during the course of the project, and the second was by interviews with both the developers and the development management. The interviews with the developers gave a lot of information about attitudes towards different XP practices, while the interviews with the management gave information mostly about how the practices were being followed <sup>[5]</sup>. For this project, because we are our own management members, in the communication, we are good at discussing without too much problem. And the key is to communicate with customers. In order to meet the needs of communication with customers without errors, we have consulted our customers with our doubts from time to time, at the same time, we have meeting with client every two weeks, to ensure that the direction of implementation without misunderstanding.
+
 
 ## Evaluation
 
@@ -136,3 +143,13 @@ Our program is not designed for general users; thus, it is not necessary for us 
 
 
 # References
+
+[1] Shrikumar, A., Greenside, P., Shcherbina, A., and Kun- daje, A. Not just a black box: Learning important fea- tures through propagating activation differences
+
+[2] Adler, P., Falk, C., Friedler, S. A., Rybeck, G., Scheideg- ger, C., Smith, B., and Venkatasubramanian, S. Auditing black-box models for indirect influence.
+
+[3] Koh, P. and Liang, P. (2017). Understanding Black-box Predictions via Influence Functions. [online] PMLR. Available at: http://proceedings.mlr.press/v70/koh17a.html.
+
+[4] OpenAI Blog. (2017). Attacking Machine Learning with Adversarial Examples.
+
+[5] Daniel, K. Introducing Extreme Programming - An Experience Report.
