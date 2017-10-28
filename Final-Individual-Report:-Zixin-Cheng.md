@@ -14,4 +14,5 @@ As a researcher, I need to try my best to fully understand the paper that we are
 | Achievement | Description |
 | --- | --- |
 | Learned the basic knowledge of machine learning. | I have learnt some machine learning knowledges from this project, including basic concepts, training model structure and random forest. |
-|Learned how to use scikit-learn|We are required to use scikit-learn to develop our training model. |
+|Learned how to use scikit-learn|We are required to use scikit-learn to develop our training model. During the development process, I have got familiar with this machine learning model.|
+|||
