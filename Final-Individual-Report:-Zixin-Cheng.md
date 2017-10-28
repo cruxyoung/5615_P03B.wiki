@@ -1,3 +1,3 @@
 ## XP roles and responsibilities
-My XP roles in this project is researcher. As a research project, all of us should involve in the research. However, our task is challenging and it is not possible for us to finish it individually. Thus, pair programming and effective communication are the most important developing skills that we should have in order to finish our tasks.
+My XP roles in this project is researcher. As a research project, all of us should involve in the research. However, our task is challenging and it is not possible for us to finish it individually. Thus, pair programming and effective communication are the most important developing skills that we should have in order to finish our tasks.<br />
 As a researcher, I need to try my best to fully understand the paper that we are required to research on - understanding black-box prediction via influence function. My responsibilities is 
