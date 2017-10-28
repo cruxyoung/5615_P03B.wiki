@@ -12,7 +12,7 @@ As a researcher, I need to try my best to fully understand the paper that we are
 |12-13|Write final group report and final individual report <br /> Prepare for the final demonstration.|Presentation slides are designed by me: <br />[Click here to download presentation slides](https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides)<br />Section "Evaluation" in the final report is written by me: <br />[Click here to view the final report](https://github.com/cruxyoung/5615_P03B/wiki/Final-Report)|
 ## Quality ensurance
 We wrote a unit test script to ensure the quality of our works. The unit test script code could be viewed here:<br />[Click here to view the unit test script](https://github.com/cruxyoung/5615_P03B/blob/jie_packed/unittest/test.py)<br />
-The unit test code has four functions, the table below illustrates the effect for each function:<br />
+The unit test code has four functions, the table below illustrates the effect for each function:
 | Function | Description |
 | --- | --- |
 |test_load_data|Test whether our program could load external dataset correctly.|
