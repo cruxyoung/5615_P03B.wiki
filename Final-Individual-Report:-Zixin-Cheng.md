@@ -9,4 +9,4 @@ As a researcher, I need to try my best to fully understand the paper that we are
 | 5 | Prepare for presentation: demostration. <br /> Write individual and group report. <br />Understand the output of the program of that paper.|Presentation slides are designed by me: <br />[Click here to download presentation slides](https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides)<br />Section "system structure" of the report is written by me: <br />[Click here to view system structure](https://github.com/cruxyoung/5615_P03B/wiki/System-structure)|
 |6-8|||
 |9-11|||
-|12-13|Write final group report and final individual report <br /> Prepare for the final demonstration.||
+|12-13|Write final group report and final individual report <br /> Prepare for the final demonstration.|Presentation slides are designed by me: <br />[Click here to download presentation slides](https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides)<br />Section "Evaluation" in the final report is written by me: <br />[Click here to view system structure](https://github.com/cruxyoung/5615_P03B/wiki/System-structure)|
