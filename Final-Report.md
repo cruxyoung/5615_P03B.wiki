@@ -1,4 +1,5 @@
 # Design Structure
+## Code Structure
 The structure of the whole project is as shown below:<br/><br/>
 your_prefer_package_name/<br/>
 |-- README.md<br/>
@@ -22,13 +23,14 @@ your_prefer_package_name/<br/>
 |&nbsp;&nbsp;&nbsp;&nbsp;   |-- __init__.py<br/>
 |-- source_datasets/<br/>
 |&nbsp;&nbsp;&nbsp;&nbsp;   |-- supermarket_600.csv<br/><br/>
-The final design of the project is very different from the beginning. Initially, we were planning on making a command line tool for easing the process of machine learning. But after several times of meeting and working together with our client, we realize that what they actually need is to get a tool which contains the method from the source code. This tool should also enable them to generate influence function diagram based on their own data. So instead of making a command line tool, we make a package which can be imported into the script of our client.<br/>
-The repository of source code is here: https://github.com/kohpangwei/influence-release/  
+The final design of the project is very different from the beginning. Initially, we were planning on making a command line tool for easing the process of machine learning. But after several times of meeting and working together with our client, we realize that what they actually need is to get a tool which contains the method from the source code. This tool should also enable them to generate influence function diagram based on their own data. So instead of making a command line tool, we make a package which can be imported into the script of our client. The repository of source code is here: https://github.com/kohpangwei/influence-release/      
+## Composition
 The project contains four directories:<br/>
 1 influence function: Our project is based on the source code of the paper. All the basic functions and implemented training models are stored in here.<br/>
-2 unittest: The directory for storing test code<br/>
-3 source_datasets: This stores the data set for the test<br/>
-4 scripts: The scripts for data transforming, training and visualization.<br/>
+2 unittest: The directory for storing test code. The test.py contains unittest code for all functions provided by Influ.<br/>
+3 source_datasets: This stores the data set for the test. Any dataset in format of csv, txt or xslx is suitable.<br/>
+4 scripts: The scripts for data transforming, training and visualization. 'rbf_test.py' contains all the core function for training the model and computing the influence. 'rbf_test_fig' read the training output and generated the influence function diagram. This script will be triggered automatically after finishing the training, but user can all this again by calling Influ.visualization() and can send the scale parameter to get a better result of view. <br/>
+## Influ
 And Influ.py is the entrance of the package, client can import this class and use it to generate influence function diagram on their data. Loading data and converting data is implemented in the class itself, the class will also have an attribute dataset which contains the loaded data. Influ provides these four methods:
 + load_data(filename)<br/>
 Load the data from your dataset, please be noticed that due to the design, the value of your label should be 1 and 2.
