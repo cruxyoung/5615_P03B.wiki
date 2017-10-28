@@ -81,7 +81,11 @@ In our project, we use tensorflow as the basic machine learning framework instea
 
 ## Information Research and Literature
 
+We try to learn and understand some of the several important machine learning model, and then choose what kind of model for analysis, in essence, each of the training model as a customer individual, and then the model analysis is the customer Of the analysis, in order to produce practical significance[1]. For this purpose, we have studied several machine learning models, including SVM and random forests. Because of the differences in these models, the main reason for determining the selected model depends on the specific data entered. First, SVM is a supervised learning model. For classification and regression analysis. Using SVM can help us divide our customers' data into two parts. Second, the naive Bayesian model needs to calculate the probability of each potential attribute, which can be used to analyse the weight of some training data. Another model we will use is called a random forest, consisting of a large number of decision trees. Under certain conditions, customer behaviour will be divided into multiple categories, so we need a decision tree to determine the different categories of different customers. 
 
+Then, due to the original shortcomings of the decision tree, we can use a random forest to obtain a more reliable training model. Individual trees in a random forest will use the same machine learning model, but they will be trained by different data sets.
+
+Later, we use the influence function to compare the results of the selected model label and the original training data to obtain the different weights of each attribute, representing the weight of each customer's behaviour[2]. The entire analysis process references and uses a published paper <sup>[3]</sup>. In order to put this theory into practice, we need to learn and summarise the technology-related information [4].
 
 ## Evaluation
 
