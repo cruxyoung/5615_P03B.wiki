@@ -14,5 +14,5 @@ As a researcher, I need to try my best to fully understand the paper that we are
 | Achievement | Description |
 | --- | --- |
 | Learned the basic knowledge of machine learning. | I have learnt some machine learning knowledges from this project, including basic concepts, training model structure and random forest. |
-|Learned how to use scikit-learn|We are required to use scikit-learn to develop our training model. During the development process, I have got familiar with this machine learning model.|
-|||
+|Learned how to use scikit-learn|We are required to use scikit-learn to develop our training model. During the development process, I have got familiar with this machine learning framework and have ability to use it to develop some basic machine learning model. However, I still have no ability to develop a high-efficiency machine learning model.|
+|Understood the paper "Understanding black box predictions via influence function" and able to modify the code that provided by user to create our own learning model.|Our major task is to modify the code that provided by the author of this paper. I did some research on these code and now have ability to use this code to create my own machine learning model.|
