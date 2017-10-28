@@ -10,3 +10,7 @@ As a researcher, I need to try my best to fully understand the paper that we are
 |6-8|Modify the code for paper "understanding black box predictions via influence function", to make sure it could load our own data. <br />|[Click here to view the modified code](https://github.com/cruxyoung/5615_P03B/blob/jie_packed/scripts/load_animals.py)|
 |9-11|Put our own data to the modified program and observe the training effectiveness and efficiency. <br />Prepare for the customer deployment. <br />Last meeting with our customer to present the achievements. |[Click here to view the training model code](https://github.com/cruxyoung/5615_P03B/blob/jie_packed/scripts/rbf_test_fig.py)|
 |12-13|Write final group report and final individual report <br /> Prepare for the final demonstration.|Presentation slides are designed by me: <br />[Click here to download presentation slides](https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides)<br />Section "Evaluation" in the final report is written by me: <br />[Click here to view the final report](https://github.com/cruxyoung/5615_P03B/wiki/Final-Report)|
+## Achievements
+| Achievement | Description |
+| Learned the basic knowledge of machine learning. | I have learnt some machine learning knowledges from this project, including basic concepts, training model structure and random forest. |
+|Learned how to use scikit-learn|We are required to use scikit-learn to develop our training model. |
