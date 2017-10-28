@@ -1,0 +1,130 @@
+Group: P03B - Analyse Customer Behaviour
+
+| Name | Main Roles | Other Roles | Individual Report Link |
+|:-----------|------------:|:------------:|:------------:|
+| ZHILINWEI CHEN |      Manager |    Researcher             | <a href=''>zche4910</a> |
+| XIN LI         |   Researcher |    Tester                 | <a href=''>xili9459</a> |
+| JIE YANG       |        Coach |    Github Experts, Tester | <a href=''>jyan3010</a> |
+| ZIXIN CHENG    |     Customer |    Researcher             | <a href=''>zche6686</a> |
+| TIANCHEN MA    |   EX Experts |    Tracker                | <a href=''>tima3358</a> |
+| LIU ZHE        |    Doomsayer |    Tester, Researcher     | <a href=''>zliu0098</a> |
+| TONG LI        |      Tracker |    Structure Designer     | <a href=''>toli8451</a> |
+
+
+# Introduction
+
+## Client Requirements
+
+
+
+## Design Structure
+
+The structure of the whole project is as shown below:<br/><br/>
+your_prefer_package_name/<br/>
+|-- README.md<br/>
+|-- __init__.py<br/>
+|-- Influ.py<br/>
+|-- influence/<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp; |-- smooth_hinge.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- image_utils.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- hessians.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- genericNeuralNet.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- inception_v3.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- dataset.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- __init__.py<br/>
+|-- unittest/<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- test.py<br/>
+|-- scripts/<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- data_transform.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- rbf_test_fig.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- load_animals.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- rbf_test.py<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- __init__.py<br/>
+|-- source_datasets/<br/>
+|&nbsp;&nbsp;&nbsp;&nbsp;   |-- supermarket_600.csv<br/><br/>
+The final design of the project is very different from the beginning. Initially, we were planning on making a command line tool for easing the process of machine learning. But after several times of meeting and working together with our client, we realize that what they actually need is to get a tool which contains the method from the source code. This tool should also enable them to generate influence function diagram based on their own data. So instead of making a command line tool, we make a package which can be imported into the script of our client. The repository of source code is here: https://github.com/kohpangwei/influence-release/  
+    
+### Composition
+
+The project contains four directories:<br/>
+1 influence function: Our project is based on the source code of the paper. All the basic functions and implemented training models are stored in here.<br/>
+2 unittest: The directory for storing test code. The test.py contains unittest code for all functions provided by Influ.<br/>
+3 source_datasets: This stores the data set for the test. Any dataset in format of csv, txt or xslx is suitable.<br/>
+4 scripts: The scripts for data transforming, training and visualization. 'rbf_test.py' contains all the core function for training the model and computing the influence. 'rbf_test_fig' read the training output and generated the influence function diagram. This script will be triggered automatically after finishing the training, but user can all this again by calling Influ.visualization() and can send the scale parameter to get a better result of view. <br/>
+
+### Influ
+
+And Influ.py is the entrance of the package, client can import this class and use it to generate influence function diagram on their data. Loading data and converting data is implemented in the class itself, the class will also have an attribute dataset which contains the loaded data. Influ provides these four methods:
++ load_data(filename)<br/>
+Load the data from your dataset, please be noticed that due to the design, the value of your label should be 1 and 2.
+The format of dataset can be csv, txt or xlsx
+
++ convert(feature, label)
+'feature' is a list of the features you choose. 'label' is your chosen label.This method will convert your dataset into a format that can be read by tensorflow and it will generate a compressed file called 'fake_data' which will be later read.
+
++ cal_influe(test_idx, gamma)
+This will start training and compute influence function and display the plot for visualization automatically.
+test_idx: This is the test data you choose as a standard to compute the euclidean distance for visualization.
+gamma: This is the parameter for rbf kernel.
+
++ visualization(scale)
+This will generate the plot again if you are not satisfied with the automatically generated plot. The reason for this is because the default scale for x axis and y axis is both 0.03. If you want to have better view on the distribution, you can set the scale by yoursef.    
+
+## Technical Superiority
+
+### tensorflow-gpu
+In our project, we use tensorflow as the basic machine learning framework instead of scikit-learn, which is more complicated but the advantage is that tensorflow support not only CPU but also GPU. So with the help of CUDA platform and CNN kit from NVIDIA, the tensorflow could finish the training and influence function calculating in a much faster speed. 
+
+## Potential Value of This Product
+
+
+
+## Information Research and Literature
+
+
+
+## Evaluation
+
+### Use of standard frameworks
+
+Our program use scikit-learn as machine learning framework. This is a requirement that provided by our client. Moreover, we are required to research a paper – Understanding black-box predictions via Influence functions. The authors of this paper use tensorflow as machine learning framework. Thus, we also used tensorflow the simulate influence function in our program.
+
+The data visualization framework that we used called matplotlib. Although the most popular data visualization framework in data analysis field is d3.js, but we decide not to use it. The reason is that d3.js does not natively support python, and we are required to export all generated data to d3js script before the d3js script generation diagrams. Such operation will significantly influence the running performance of our program. Thus, we decide to use matplotlib, which is one of the most popular python data visualization framework, to visualize our data. 
+
+The links below are the articles that we researched before we made this decision:
+<a href='https://github.com/cruxyoung/5615_P03B/wiki/Are-there-any-python-libraries-that-compare-to-d3.js-in-the-variety-and-quality-of-data-visualizations-they-can-produce%3F'>Are-there-any-python-libraries-that-compare-to-d3</a>
+<a href='https://groups.google.com/a/continuum.io/forum/#!topic/bokeh/xaGsrSc0nW4'>Deciding between Python Bokeh or d3,js for a project</a>
+
+The data processing package that we used called pandas. Pandas is a data processing framework that designed for big data analysis, which is suitable for our project. Our program need to process a large amount (usually millions of lines) of data. Pandas provide a series of high-performance data processing APIs to ensure the high-effectiveness data-processing process. 
+
+The links below are the articles that we researched before we decide to use pandas:
+<a href='https://tomaugspurger.github.io/modern-4-performance.html'>modern-4-performance</a>
+<a href='http://gouthamanbalaraman.com/blog/numpy-vs-pandas-comparison.html'>numpy-vs-pandas-comparison</a>
+
+### Unit test
+
+We wrote a unit <a href=”test script”>test script</a> to test the usability of our program. The unit test script contains four functions: 
+
+- test_load_data: To test whether our program could load external dataset correctly.
+
+- test_convert: To test whether our program could correctly convert the data from original data format to data format we defined.
+
+- test_cal_influence: to test the usability of influence function calculation module.
+
+- test_visualisation: to test the usability of data visualization function module.
+
+### Acceptance test
+
+Our program is not designed for general users; thus, it is not necessary for us to consider the user experience. We observed the relationship between training times and prediction accuracy. The testing result indicated there is a directly proportional relationship between these two elements. Thus, our training model has effect and it is acceptable.
+
+
+# Reflection
+
+## Group Processes
+
+
+
+## Extreme Programming Feedback
+
+
+# References
