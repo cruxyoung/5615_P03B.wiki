@@ -77,6 +77,11 @@ In our project, we use tensorflow as the basic machine learning framework instea
 
 ## Potential Value of This Product
 
+In our product, the core part is to analyse given data and get each data identity's influence to the final model. Influence can be positive or negative, in which positive means it make the machine learning model grow into correct result and negative means not. With this key functionality, there are several potential values for our product. 
+
+For merchants, they can use this product to help them reappear success cases and avoid failed ones. By observing the analysis result, which is the influence function of each training data, merchants can easily find out what kinds of feature can make more positive influence on the final result and then use this data as guide of future work. Also, after knowing features of which have negative influence on the result, merchants can avoid these scenes by avoiding specific features.
+
+In research domain, there is a variety of applications based on the result like creating training-set attacks to debugging models and fixing datasets which was mislabeled before. These applications are all based on the influence function which means bettering understanding model behavior by observing how the final model was derived from its training data. 
 
 
 ## Information Research and Literature
