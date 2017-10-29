@@ -13,3 +13,8 @@
 ### Description
 #### Reduce the data size
 We are given a latest paper about influence function and together the source code of it. To understand and use the theory and source code in our project, I spent lots of time to study the theory at the beginning. And then debugging the code also took me lots of time because the author obviously have a high performance computing platform so that he does not really need to care about the size of the data. But I only have laptop to do the same thing and after the original data being loaded, it needs roughly **27 GB** memory to temporarily storing the data during the computation. Unfortunately, our largest memory is only 16 GB which is far less than the requirement. So my solution is to divide the original data into ten parts, then only take one part for the training. By this way, I get the much smaller data and I can fit it into my small memory successfully. To verify the correctness of splitting in such a way, I compared each smaller result with the original data. And the pattern of these results have a similar pattern as the original one.
+#### Build the final version of the project
+During the development process, the project is composed of several python scripts so that it can be easily debugged. But this is not the format we want it to be when it is handed over to the client. So I reformat the code and directory so that our user can import the realised function to their scripts.
+#### Tests
+We do not have so many tests in this project because we only have a small number of functions which are exposed to customer. So that I only provide the tests for those functions rather than the process of computing influence.
+#### 
