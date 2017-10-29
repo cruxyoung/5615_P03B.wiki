@@ -164,7 +164,7 @@ Moreover, we know how to cooperate with clients and how to use Extreme Programmi
 
 2) group management
 
-We defined the background and tasks of our project by frequent communications with our clients before implementing our development. Because we tried to avoid scope creep which will influence our entire project. (view the project task definition [链https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks]) . Although we cannot think about all the conditions we may encounter and make some future plans in advance, it is a good way to reduce requirements changing, which will improve our efficiency a lot.
+We defined the background and tasks of our project by frequent communications with our clients before implementing our development. Because we tried to avoid scope creep which will influence our entire project.  <a href='https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks'>view the project task definition</a> . Although we cannot think about all the conditions we may encounter and make some future plans in advance, it is a good way to reduce requirements changing, which will improve our efficiency a lot.
 
 We set up a Gantt Chart to plan and supervise our process, <a href='https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Group-reflections-and-conclusions'>View the Gantt Chart</a>. We tried our best to follow the plan, while it always be some unexpected things happen, so we communicate with clients as more as poosible and perfect the plan with the project developing.
 
