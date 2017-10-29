@@ -5,7 +5,7 @@ Group: P03B - Analyse Customer Behaviour
 | ZHILINWEI CHEN |      Manager |    Researcher             | <a href=''>zche4910</a> |
 | XIN LI         |   Researcher |    Tester                 | <a href=''>xili9459</a> |
 | JIE YANG       |        Coach |    Github Experts, Tester | <a href=''>jyan3010</a> |
-| ZIXIN CHENG    |     Customer |    Researcher             | <a href=''>zche6686</a> |
+| ZIXIN CHENG    |     Customer |    Researcher             | <a href='https://github.com/cruxyoung/5615_P03B/wiki/Final-Individual-Report:-Zixin-Cheng'>zche6686</a> |
 | TIANCHEN MA    |   EX Experts |    Tracker                | <a href=''>tima3358</a> |
 | LIU ZHE        |    Doomsayer |    Tester, Researcher     | <a href=''>zliu0098</a> |
 | TONG LI        |      Tracker |    Structure Designer     | <a href=''>toli8451</a> |
@@ -123,7 +123,7 @@ The links below are the articles that we researched before we decide to use pand
 
 ### Unit test
 
-We wrote a unit <a href=”test script”>test script</a> to test the usability of our program. The unit test script contains four functions: 
+We wrote a unit <a href=”https://github.com/cruxyoung/5615_P03B/blob/master/unittest/test.py”>test script</a> to test the usability of our program. The unit test script contains four functions: 
 
 - test_load_data: To test whether our program could load external dataset correctly.
 
