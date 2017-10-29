@@ -1,0 +1,15 @@
+### Unikey: jyan3010
+
+# Contributions
+## Technical contributions
+| No.  | Task Name | Link Evidence |
+| --- | ---| --- |
+| 1 | research the source code | https://github.com/cruxyoung/5615_P03B/tree/jie_influ/influence  |
+| 2 | reduce the data set for debugging | https://github.com/cruxyoung/5615_P03B/blob/jie_influ/scripts/data_transform.py |
+| 3 | test the capacity our computing platform using different size of data | https://github.com/cruxyoung/5615_P03B/tree/jie_influ/source_datasets | 
+| 4 | build the final version of project  | https://github.com/cruxyoung/5615_P03B/tree/master/source_datasets | 
+| 5 | write the document for client  | https://github.com/cruxyoung/5615_P03B/blob/jie_influ/README.md |
+| 6 | write the unit test for project | https://github.com/cruxyoung/5615_P03B/blob/master/unittest/test.py |
+### Description
+#### Reduce the data size
+We are given a latest paper about influence function and together the source code of it. To understand and use the theory and source code in our project, I spent lots of time to study the theory at the beginning. And then debugging the code also took me lots of time because the author obviously have a high performance computing platform so that he does not really need to care about the size of the data. But I only have laptop to do the same thing and after the original data being loaded, it needs roughly **27 GB** memory to temporarily storing the data during the computation. Unfortunately, our largest memory is only 16 GB which is far less than the requirement. So my solution is to divide the original data into ten parts, then only take one part for the training. By this way, I get the much smaller data and I can fit it into my small memory successfully. To verify the correctness of splitting in such a way, I compared each smaller result with the original data. And the pattern of these results have a similar pattern as the original one.
