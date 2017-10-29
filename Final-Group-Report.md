@@ -142,9 +142,58 @@ Our program is not designed for general users; thus, it is not necessary for us 
 
 ## Group Processes
 
+As an agile software development methodology, Extreme Programming can help us improve our project quality and to be responsive to clients’ changing requirements, which is the big differences and advantages compared with traditional waterfall development method. Additionally, this methodology indeed speeds up the process of our project development.
+
+The problem we encountered in during Extreme Programming process is that it is hard to assign tasks clearly and reasonably to every member in our group. Moreover, it is hard to avoid a huge amount of duplication of codes due to the pair programming.
+
+In hindsight, we would do tasks assignment differently and try to reduce much pair programming in our project because it will improve our working efficiency and avoid unnecessary repeated work.
+
+As for Extreme Programming roles assignment, in order to improve teamwork quality, we assign the roles in a different way compared with Extreme Programming. We set up 7 different roles in our project which are Manager, Customer, Coach, Researcher, Doomsayer, Scrum Master and Tracker. While we did not just distribute each single role to each member, the fact is that every member in our group will have one main role and some other roles. 
+
+<a href='https://github.com/cruxyoung/5615_P03B/wiki/0.-Group-Report1-P03B'>View the roles assignment detail.</a>
+
+We thought that it will be better for us to be responsible for our staff, we can supervise with each other during the development process because we have different roles.
+As for pair programming, it is a good way to handle problems quickly, but in our project, we found it will results in a large amount of duplication of codes. So, we conclude that not every task is suitable to using this programming way, we should analyze different conditions before using this method regarding to different tasks.
+
+#### Reflections on group aspects as well as product and processes
+
+1) technical achievements
+
+Through this project, we got familiar with the machine learning and learned much about related knowledge, such as influence function, tensorflow. We understood how to set up a platform and use it to compare the input data, then analyze those date and finally, output the analysis result and visualize it to make our clients easier to understand.
+Moreover, we know how to cooperate with clients and how to use Extreme Programming development method to implement our project efficiently.
+
+2) group management
+
+We defined the background and tasks of our project by frequent communications with our clients before implementing our development. Because we tried to avoid scope creep which will influence our entire project. (view the project task definition [链https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks]) . Although we cannot think about all the conditions we may encounter and make some future plans in advance, it is a good way to reduce requirements changing, which will improve our efficiency a lot.
+
+We set up a Gantt Chart to plan and supervise our process, <a href='https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Group-reflections-and-conclusions'>View the Gantt Chart</a>. We tried our best to follow the plan, while it always be some unexpected things happen, so we communicate with clients as more as poosible and perfect the plan with the project developing.
+
+Additionally, we set up regular client meeting and group meeting throughout all the project. The client meeting is held every 2 weeks, we will conclude the updated process of our project and some confused questions so that we can communicate these with our client. The group meeting is held every week, group members can communicate with each other and discuss some potential problems. However, sometimes the meeting time is hard to coordinate because our group has 7 members and we have different classes. Thus, we decide that we have to hold the meeting regularly to make our project in process, if someone cannot attend on time, we will get second supplement online meeting to ensure every member in our group in process.
+
+3) Methodology followed
+
+Agile software development methodology-Extreme Programming. The whole development process is following this methodology.
+Make a Gantt Chart to plan and manage our project development.
+Continuous process rather than batch, we had a large amount of small releases with continuous integration to improve our implement quality. Clients will give us some improvement advice on our releases and we will implement soon together to meet clients’ requirements.
 
 
 ## Extreme Programming Feedback
+
+We have seven members and eleven XP roles including seven main roles in our group, everyone in the group has a main role and several sub roles to support others, roles allocation has shown in the beginning.
+
+<b>Manager</b>: As a manager, he should schedule the team in several parts, form meeting and makes sure the meeting process is followed. Actually, out leader did great job with this role. We set up a meeting within group every Monday in the tutorial for programing feedback, and a meeting with our clients at Wednesday every fortnight to report our progress to the clients. Except that, the tasks have been allocated to every member accurately and timely so that everyone can finish its own work efficiently.
+
+<b>Customer</b>: The customer takes charge of user stories and some functional tests. In our project, finding out and defining what project should be implemented. Our customer wrote some documents to define the project and make sure that what we did can satisfy clients ‘requirements.
+
+<b>Coach</b>: The coach aims to guide team members and help them when they have trouble with coding and programing. In our project, our coach learns how to use the scikit-learn and then transfer the tutorial into a little demo for other group members to understand the library quicker. And for some team members with no experience of coding in python, our coach provides help to them.
+
+<b>Researcher</b>: The researcher should search for files and resources for group members to help them understanding and implementing the project easily. In our project, most of us play a role as a researcher because it is a research project and one of the important tasks for us is understanding the papers which given by our clients.
+
+<b>Doomsayer & GitHub experts</b>: The doomsayer exists and points out when we are in big trouble. It is not a big project with our team so the doomsayer actually did not has change to make contribution. However, the doomsayer in our team also play as a GitHub expert. For the reason that most of us did not have experiences using GitHub, the GitHub expert undertakes the main part of works dealing with GitHub.
+
+<b>Scrum master</b>: The scrum master is the facilitator for an agile development team. He manages the process for how information is exchanged. In our project, our scrum master explained XP to every group member during every meeting. When scrum master noticed that the working mode was out of XP, he reminded teammates and improved that together.
+
+<b>Tracker</b>: The tracker should follow every meeting and asks each programmer how he’s doing, takes action if things seems to be going off track. In our project, the tracker asked for progress feedback at the meeting every Monday. If some programmer meets trouble in coding, we asked help from coach and other programmer or plan to meet with our clients to discuss with them.
 
 
 # References
