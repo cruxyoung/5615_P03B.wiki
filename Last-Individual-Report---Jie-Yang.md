@@ -17,4 +17,5 @@ We are given a latest paper about influence function and together the source cod
 During the development process, the project is composed of several python scripts so that it can be easily debugged. But this is not the format we want it to be when it is handed over to the client. So I reformat the code and directory so that our user can import the realised function to their scripts.
 #### Tests
 We do not have so many tests in this project because we only have a small number of functions which are exposed to customer. So that I only provide the tests for those functions rather than the process of computing influence.
-#### 
+#### Research the source code
+The paper also comes with a source code which implemented the computation of influence value and the source code is under a MIT license which means we can use this code and modify it. The source code is constructed in a good structure and a docker file containing the environment is also provide, but there are not enough comments in the code so the adaption is still challenging. And the source code is design specifically for the experiments of the paper so many places are hard coded. I have to split the essential part out and reorganize them which is challenging as well.
