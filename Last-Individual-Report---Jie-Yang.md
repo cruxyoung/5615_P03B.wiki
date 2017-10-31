@@ -21,6 +21,7 @@ The paper also comes with a source code which implemented the computation of inf
 
 ## Non-technical contributions
 | No.  | Task Name | Link Evidence |
+| --- | ---| --- |
 | 1 | write the document for clients | https://github.com/cruxyoung/5615_P03B/blob/master/README.md |
 | 2 | record the video for demonstration | https://www.youtube.com/watch?v=RR16eqSK59M |
 | 3 | communicate with the clients | N/A |
