@@ -17,10 +17,16 @@ After consult the writer of paper "Understanding Black-box Prediction via Influe
 
 # Achievements
 1.Learned the Extreme Programming (XP)
+Extreme programming is one type of agile software development. In this project, I learned this work pattern and play different roles. In the extreme programming, every team members should communicate with each other and clients. During the process of software development, Extreme Programming can help developers improve productivity.
 
 2.Learned basic knowledge of the machine learning
-
 At the beginning of the course, I studied the [machine learning online course](https://www.coursera.org/learn/machine-learning) created by Stanford University and read the [machine learning tutorial](https://github.com/cruxyoung/5615_P03B/blob/Nelson_demo/deep%20learning%20tutorial.pdf). In this process, I gained the basic knowledge of the machine learning such as concept, data model and three kinds of models.
 
 3.Learned the support vector machines
-3.Learned the influence function  
+Support Vector Machines is my main research task, I studied it for a long time.Support Vector Machines are learning models used for classification, it is an important model in machine learning and easy to use to process data.
+
+4.Learned the influence function
+The requirement form clients is to modify the code which was given in the paper "Understanding black box predictions via influence function". I studied the paper and learned how to use it in my machine learning model.
+
+5.Learned the version control
+GitHub is the version control tool we choose, it is a good tools to record the whole project and it suits our project. I Learned the skills of Github and understand how to cooperate with others when we develop the software.
