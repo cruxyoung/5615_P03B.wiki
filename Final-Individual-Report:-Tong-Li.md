@@ -12,15 +12,19 @@ At the last 6 weeks, my main contribution is understanding the paper “Understa
 
 # Achievements
   
-1.Learned working as a team
+1.Learned working as a team  
+
 We applied extreme programming patterns in this project, everyone in the team played an important role in the teamwork. We have to learn how to communicate with each other to make our work flawless. Also, this pattern is effective and can be applied in other projects.
 
  
-2.Learned deeply knowledge of machine learning 
+2.Learned deeply knowledge of machine learning   
+
 In the past I knew less about machine learning but now I achieve the knowledge of machine learning and some of the models like SVM, random forests, etc.
  
-3.Learned the version control
+3.Learned the version control  
+
 For the reason that Bitbucket is not friendly for the team of seven members, we use GitHub to realize version control. GitHub is useful while dealing with confections so it is suitable for our project. At the beginning, I am not quite familiar with the operation of GitHub. But with the help of other team members and self-study, now I am able to apply version control in other project.
 
-4.Learned influence function
+4.Learned influence function  
+
 I learned influence function from the paper given by the clients so that I am able to design the structure of the project.
