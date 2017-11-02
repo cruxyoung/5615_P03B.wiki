@@ -30,19 +30,19 @@ All of us also are researcher and tester because our project is a research proje
 (9) I downloaded the source code of the paper “Understanding Black-box Predictions via Influence Functions” and tried to run the source code. And we need to make it useful to our peoject.
 
 (10) I learned 10 classic sci-kit case study.
-http://www.baglom.com/b/10-scikit-learn-case-studies-examples-tutorials-cm572/
+
 (11) I learned the tensorflow by myself and watch the tutorial. I have installed the visualenv and created a visual environment for tensorflow. Additionally, I learned the basic usage of tensorflow module and knowed how to code the structure of tensorflow neural net. I learned the random forest and linear regression on the tensorflow module.
 
 ## 2.3 The list of contributions and evidence
 The No. of the contributions is from (1) to (11), which is corresponding with the contributions above.
 
 | Schedule | No. | Description | Evidence Link |
-|:-----------|:------------|:------------|:------------|
-| week2-3 | (1); (2). |1. Conclude the project background; <br />2. Define the project tasks; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks">View the project background;</a><br/> <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks "> View the project tasks.</a>
-| week4-5 | (3); (4); (5). | 1. Define the user roles; <br/>2. Understand the different roles in XP; <br/>3. Start to write the user stories; | <a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Roles"> View the user roles;</a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm"> View roles in XP;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/What-is-a-user-story%3F"> View the concept of user story;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Stories"> View user stories of our project;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/Influence%20function.pdf"> View the study notes of influence function paper.</a>
-| week6-8 | (6); (7); (8); (9); (10). | 1. Understand the tensorflow and run an example; <br/>2. Learn the Radom Forest model; <br/>3. Learn the scikit-learn and implement “KNeighboursClassifier” model; <br/>4. Debug the “Influence function” source code | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Tensorflow"> View the tensorflow material;</a><br/><a href="http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html"> View the random forest material;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py"> View the tensorflow example code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/ScilearnTutorial.py"> View the scikit-learn code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/tree/Xin-Li_demo/influence-release/scripts"> View the Influence function code.</a>
-|week9-11|();|1.|
-|week11-13|();|1.|
+|:-------------|:------------|:------------|:------------|
+| week2-3 | (1); (2); (4). |1. Conclude the project background; <br />2. Define the project tasks;<br/> 3. Assign the group roles | <a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks">View the project background;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/Draft-of-Project-Background-and-tasks "> View the project tasks. </a><br/><a href="https://www.tutorialspoint.com/extreme_programming/extreme_programming_roles.htm"> View roles in XP;</a>
+| week4-5 | (3); (9). | 1. Define and perfect the user roles; <br/>2. Run “influence function” source code; <br/>3. Write and update the user stories; <br/>4. Prepare and demonstrate the first demo| <a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Roles"> View the user roles;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/wiki/User-Stories"> View user stories of our project;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/Influence%20function.pdf"> View the study notes of influence function paper.</a>
+| week6-9 | (6); (7); (8); (10); (11). | 1. Understand the tensorflow and run some examples; <br/>2. Learn the Radom Forest model; <br/>3. Learn the scikit-learn and implement “KNeighboursClassifier” model; <br/>4. Use the “Influence function” source code in our project.| <a href="https://github.com/cruxyoung/5615_P03B/wiki/Tensorflow"> View the tensorflow material;</a><br/><a href="http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html"> View the random forest material;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/TensorflowExample.py"> View the tensorflow example code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/ScilearnTutorial.py"> View the scikit-learn code;</a><br/><a href="https://github.com/cruxyoung/5615_P03B/tree/Xin-Li_demo/influence-release/scripts"> View the Influence function code.</a><br/><a href="https://github.com/cruxyoung/5615_P03B/blob/Xin-Li_demo/linear_regression.py"> View the linear regression example.</a><br/><a href="http://www.baglom.com/b/10-scikit-learn-case-studies-examples-tutorials-cm572/y"> View the sci-kit use case I studied. </a>
+|week10-11 |(5);|1. Deployment of client environment;<br/> 2. Do some tests in our project.|<a href="https://github.com/cruxyoung/5615_P03B/tree/master/scripts"> View the test scripts. </a>
+|week12-13 | |1. The conclusion of the whole project; <br/> 2. Prepare the last presentation and demo | <a href="https://github.com/cruxyoung/5615_P03B/tree/ZixinCheng_demo/Presentation%20slides"> View the presentation slides. </a>
 
 # 3. Challenges and solutions
 
@@ -64,3 +64,5 @@ The No. of the contributions is from (1) to (11), which is corresponding with th
 (b) I have been familiar with the scikit-learn and tensorflow;
 
 (c) I have totally understood the paper “Understanding Black-box Predictions via Influence Functions”. Additionally, we learned some interesting math knowledge which can be used in program to make our results easily.
+
+(d) I got a further understanding of the importance of team work and use Extreme Programming method in a software development.
